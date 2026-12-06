@@ -1,0 +1,6 @@
+Project Infinity-X — Xiaomi 13 (fuxi) UNOFFICIAL
+
+Первый выпуск OTA-канала / Initial OTA channel
+
+Для этой ленты ещё нет опубликованных ZIP. Генератор запишет метаданные после публикации полной A/B сборки.
+No ZIP has been published for this feed yet. The generator will add metadata after a full A/B build is published.
