@@ -2,6 +2,12 @@
 
 [English](CHANGELOG.md) · [Русский](CHANGELOG.ru.md)
 
+## 2026-12-08 — Linux 5.15.227 kernel update
+
+- Updated the fuxi kernel base from Linux 5.15.223 to 5.15.227 using the LineageOS `lineage-21` branch. Stable kernel updates were integrated while preserving Xiaomi fuxi-specific HWID, IR, thermal and charging changes. Commit `49f2d35d4418` in `kernel_xiaomi_sm8550`, branch `inf`.
+- Compiled 10 changed kernel and driver object files and ran `git diff --check`.
+- A full kernel or ROM build was not run. The updated kernel has not been flashed, so on-device operation still needs verification.
+
 ## 2026-12-06 — Device/vendor review and OTA setup
 
 The changes below were committed locally on branch `inf`. A new ROM was not built with them. These notes describe source work from this chat and do not claim that it is present in an installed or published build.

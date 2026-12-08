@@ -3,3 +3,6 @@ Project Infinity-X — Xiaomi 13 (fuxi) UNOFFICIAL
 Нет опубликованной сборки. Изменения исходников от 2026-12-06 ещё не собраны и не прошиты.
 
 No release build is published. The 2026-12-06 source changes have not been built or flashed.
+
+2026-12-08: исходники ядра обновлены до Linux 5.15.227. Обновление ещё не собрано и не прошито.
+2026-12-08: kernel sources updated to Linux 5.15.227. The update has not been built or flashed.
