@@ -4,9 +4,11 @@
 
 ## 2026-12-08 — Linux 5.15.227 kernel update
 
-- Updated the fuxi kernel base from Linux 5.15.223 to 5.15.227 using the LineageOS `lineage-21` branch. Stable kernel updates were integrated while preserving Xiaomi fuxi-specific HWID, IR, thermal and charging changes. Commit `49f2d35d4418` in `kernel_xiaomi_sm8550`, branch `inf`.
-- Compiled 10 changed kernel and driver object files and ran `git diff --check`.
-- A full kernel or ROM build was not run. The updated kernel has not been flashed, so on-device operation still needs verification.
+- Updated the kernel to 5.15.227. The complete list of upstream commits is in `17/changelog/kernel-lineage-21-5.15.223-to-5.15.227-commits.txt`.
+- Reduced log severity for routine WLAN, display and charging states.
+- Added the missing `ims-dataservice-daemon` and `lib-imsdcservice.so` from OS3.0.310 to the device and vendor trees.
+- Updated the device and common trees with stock display, haptics, NFC/eSE and RIL properties. Fixed thermal permissions, IR settings and radio blobs.
+- Preserved the camera's stock product identity and allowed Camera HAL access to GPU devfreq. Added stock Dolby DAX settings, MiSound and volume synchronization.
 
 ## 2026-12-06 — Device/vendor review and OTA setup
 

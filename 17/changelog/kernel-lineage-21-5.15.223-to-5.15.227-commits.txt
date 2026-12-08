@@ -1,0 +1,1304 @@
+Complete upstream history represented by the Fuxi kernel source update.
+Source: LineageOS/android_kernel_qcom_sm8550, branch lineage-21.
+Base commit: 95f7ad73468f8b7fa7953464539ac010dc407d4a (Linux 5.15.223).
+Target commit: e8f4a85192961c8b883f9fb6926642d1fe7d67f4 (Linux 5.15.227).
+The range contains 1298 commits, including merge commits. The source tree was integrated as one local commit.
+
+25504c55fe63ecca8633c10afcfdb58573e59571 2026-10-26 BACKPORT: HID: synchronize input before cleaning up a failed probe
+2a93eb2a754daa135d1345224bd325ac4cc44348 2026-10-27 UPSTREAM: Bluetooth: RFCOMM: fix NULL dereference of dlc->session in RFCOMM_CONNINFO
+ba81733ff260b1b174a0382ded6e57c8545a9981 2026-10-30 FROMGIT: usb: gadget: f_midi: fix UAF race during IN request handling
+614d41691e5f2a22038f81a9382ab45902a505c0 2026-11-02 UPSTREAM: HID: core: introduce hid_safe_input_report()
+d0c3f76fc3b76623858fa2786971ac5a0980d48b 2026-11-02 UPSTREAM: HID: uhid: convert to hid_safe_input_report()
+a2d82bdc784f51edb7d7166a68eba049f6040a39 2026-11-02 UPSTREAM: ipv4: free inet_opt and ireq_opt after an RCU grace period
+238d6ed0dbc3b0e2a93392371f4fd5f956ac61cc 2026-11-02 UPSTREAM: usb: gadget: udc: Fix use-after-free in gadget_match_driver
+3c09af4d0cc874890af31912c050e0ec377aad7a 2026-11-02 BACKPORT: usb: gadget: udc: fix use-after-free in usb_gadget_state_work
+17e64880cdce02079d8cb00fe2de68f49544f41f 2026-11-02 ANDROID: usb: gadget: udc: fix UAF during gadget teardown (KABI-safe)
+3639b35e0c7c89121db799d6fbbb15f7bb505e4d 2026-11-02 UPSTREAM: arch: xtensa: defconfig: Drop obsolete CONFIG_NET_CLS_TCINDEX
+236eb5a76090b12310cc6dfd9cf9c224b779339e 2026-11-02 UPSTREAM: f2fs: fix to skip f2fs_balance_fs() if checkpoint is disabled
+8de8b50a4e631e70f9719561650e4403788b2db0 2026-11-02 UPSTREAM: net: fix udp gso skb_segment after pull from frag_list
+6bb0f95ec79183dacb69de2f7b32b832349c274f 2026-11-02 BACKPORT: rcu: Fix delayed execution of hurry callbacks
+fb00dbe3b786b485f06710c6c04d62bd1ab6ff29 2026-11-02 BACKPORT: mm/damon/core: prevent unnecessary overflow in damos_set_effective_quota()
+87b844150f0474c6353393b73ffa745950fa5806 2026-11-02 UPSTREAM: wifi: cfg80211: sme: cap SSID length in __cfg80211_connect_result()
+e07a7f46cbb422c7a09f47984a83ad246bee9be1 2026-11-02 BACKPORT: mm/damon/core: set quota->charged_from to jiffies at first charge window
+98e6a980a460e16512be2c51bf8e91f22118ab47 2026-11-02 BACKPORT: mm/damon/core: set effective quota on first charge window
+883063b235fb4b3a99ef9a51cb8795d835db798f 2026-11-02 UPSTREAM: powerpc, mm: Fix mprotect on book3s 32-bit
+59fea8fc8df92effa6849fb887905c742fc42079 2026-11-02 BACKPORT: mm/damon/core: use time_in_range_open() for damos quota window start
+2cbc678c1f9576fccb0518e1e766ae7faa9cdd85 2026-11-02 BACKPORT: cgroup/cpuset: Reset DL migration state on can_attach() failure
+671dc53a886c843218d0b63df98f63778852c69e 2026-11-02 BACKPORT: l2tp: use refcount_inc_not_zero in l2tp_session_get_by_ifname
+10a185df3055b4a46196f848c45a88b5799c4c42 2026-11-02 BACKPORT: mm/damon/core: make charge_addr_from aware of end-address exclusivity
+ff53b9ca2d67f7427896d5adda95cccecae1c6f6 2026-11-02 BACKPORT: rpmsg: char: Fix use-after-free on probe error path
+ee31c49ad7fbd3e2ae1458af336af6f3ee1f433d 2026-11-02 BACKPORT: KVM: arm64: Sync SPSR_EL1 when injecting an exception into a pVM
+82b157b6492514e7ae1d8baf89f29fa7723645c0 2026-11-02 BACKPORT: wifi: nl80211: validate nested MBSSID IE blobs
+2e437dd06e8231009e1601c571a40b659c0e4da7 2026-11-02 BACKPORT: wifi: nl80211: clean up color-change beacon data on errors
+257f970022c5274f7fb59baea8c48212d4e64dad 2026-11-02 BACKPORT: virtio_mmio: disable IRQ wake before free_irq
+2aba31013945217584433b1695a97dbafd897288 2026-11-04 Merge tag 'ASB-2026-11-02_13-5.15' of https://android.googlesource.com/kernel/common HEAD
+669bc87f4f4f4e2f711a52592272885eeb76aa9b 2026-11-17 Revert "watchdog: cpu5wdt.c: Fix use-after-free bug caused by cpu5wdt_trigger"
+fd3dbd0333b6e1d19bc963fe067639f84e7baefa 2026-11-17 Revert "Bluetooth: btqcomsmd: destroy RPMsg endpoints before freeing hci_dev"
+965ac1e15fe38b5858634e7f5a0a4978cf33d13d 2026-11-17 Revert "Bluetooth: btqcomsmd: Convert to platform remove callback returning void"
+a46ac6d1bebab5057cad8f0e8f76a59746663677 2026-11-17 Revert "wifi: wlcore: Fix runtime PM leak in wlcore_remove()"
+cb2aeda388e855b9dc4e5f1bcf00bef8f8488d63 2026-11-17 Revert "wifi: wlcore: Convert to platform remove callback returning void"
+3e668742196de2acb5cfba3822dc8fba5be28fee 2026-11-17 Revert "wifi: wl12xx: Drop if with an always false condition"
+9d15cbcc805d85b369ff2760f68f2518849d1846 2026-11-17 Revert "serial: imx: serialize imx_uart_ports[] lifetime"
+faefb835e8debdfc5d0a127335673128c2ee50c7 2026-11-17 Revert "serial: imx: Convert to platform remove callback returning void"
+335ada15ad26e199b8c527341ad8886959dc6660 2026-11-17 Revert "usb: gadget: at91_udc: Convert to platform remove callback returning void"
+8fb4e49823e12a86db37b3ce45e1874b91801751 2026-11-17 Revert "xfrm: prevent policy_hthresh.work from racing with netns teardown"
+2c3d907dd15f4e30d4c35b9f7a7a5078de6a1b1f 2026-10-30 KEYS: Fix key_reject_and_link() race with keyring restriction
+3f73fb7b54b917ce575d18094afb7514922c4e5d 2026-10-30 KEYS: trusted: Fix blob allocation size in tpm2_key_decode()
+4876f09ce222e140a73aad950882b3605440c935 2026-10-30 keys/trusted_keys: return immediately after TPM unseal failure
+67da3eec264aeb67835886720243ae2dc1463315 2026-10-30 io-wq: order the exit bit against worker creation task work
+b3551911dc1d6a2694c2a5010991b38e6e0ed7b6 2026-10-30 signal: don't retarget shared signals in a dying thread group
+700e62ea909a70b9f72692d8b7a192ac7ebde0aa 2026-10-30 Linux 5.15.224
+ab9cdf1291be551da999510b30216a2886074d7a 2026-11-06 xen-netback: Fix UAF when reading statistics data
+0e786123e46d08d2247ce93a5435e45ed9f4c5d1 2026-11-06 xen-netback: defer xenvif_mcast_addr_list_free()
+2c9ccbe0ffcff3615c7ad917c49b67571a41f21c 2026-11-06 xen-blkback: Avoid UAF when reading I/O statistics
+29c6cdaac04a6989a7ed4ae4275ce4244e617f58 2026-11-06 Linux 5.15.225
+0d108e1e8c7b51616fafc1e0c9bef100c9d97d86 2026-11-17 Merge 5.15.225 into android13-5.15-lts
+bbc44e0e30a8aa21c6d7c2f9429dfa32f2b55ad0 2026-11-07 ANDROID: drivers/wrapfd: Add seek support for wraps
+bb59ff6cf2379819a9360fad08a8514eabe535e1 2026-11-07 UPSTREAM: mm: Add PAGE_ALIGN_DOWN macro
+f3b9ea72f55141a569a567fddfe7521400c56c44 2026-11-07 ANDROID: drivers/wrapfd: Fix unaligned size loading issues
+07cc202a180dafd84298a31563b089928559f046 2026-11-07 ANDROID: selftests/wrapfd: Define a wrapper for remap_file_pages()
+7cd85d5f2355c8bd70a0ca7e3c580e439750e1ae 2026-11-07 ANDROID: selftests/wrapfd: Skip tests if kernel does not support wrapfd
+010319c364d0612c3c233efab6756370ca6e90bc 2026-11-07 ANDROID: selftests/wrapfd: Fix content buffer memory leak
+7c16bc77b75c951a0d4d4d4e1dc11a86caf0b95b 2026-11-07 ANDROID: drivers/wrapfd: Ensure wrap is not empty before loading
+a0b814e05a719570d519e350d25a071aaf237d83 2026-11-07 ANDROID: drivers/wrapfd: Fix wrapped read-only file bypasses
+563235aee1f9fda564e3f4a182601f63931f2838 2026-11-07 ANDROID: drivers/wrapfd: Support unaligned file/buffer offsets
+4b89bde69a4c1453521ca81846ba54b12398caf5 2026-11-07 ANDROID: drivers/wrapfd: Improve code hygiene
+95ff2958b1cf27d7154e80da7e0c5f2318466a7e 2026-11-07 ANDROID: drivers/wrapfd: Split I/O requests and submit asynchronously
+052beeaf54bcd4983d2a608c336c481cf0c81de6 2026-11-07 ANDROID: drivers/wrapfd: Fix end bounce buffer overwrites
+4193f5c0576fcbb46a36344f5eab666b15093a8a 2026-11-07 ANDROID: drivers/wrapfd: Prevent subtraction underflow in file load path
+a5a9930e03c61e245e77f94ef4d0fef4d57c5092 2026-11-07 ANDROID: selftests: wrapfd: Fix test source file license header
+170e46ec45bf4e25944ca56729b41e4739520f7d 2026-11-09 UPSTREAM: exec: Cleanup POSIX timers right after de_thread()
+e52ac156ad237fd6eac9867f15327c2096bc4f4d 2026-11-09 UPSTREAM: mm: memcontrol: fix NULL pointer deref and UAF from high_work_func() on dying memcg
+e519955bf54ce4a9a07b7d92cd59ced4779c1d45 2026-11-09 UPSTREAM: tracing/histograms: Reject non-stacktrace fields for synthetic stacktrace fields
+3f0fd7f6624d7b99bd8d93cbcfe0241bc92d6448 2026-11-09 UPSTREAM: tracing: Set the trace clock before registering the histogram trigger
+237c3701fb391c94e9d90c08736c2051b59b47da 2026-11-12 UPSTREAM: Bluetooth: RFCOMM: connect the session socket without rfcomm_mutex
+c7a368d3402b447074307da6d57f821a7cfe44da 2026-11-13 UPSTREAM: Bluetooth: L2CAP: access chan->conn safely in get/setsockopt
+3540cf724bf0fe246a3131fd1f3e9342fa03b03e 2026-11-13 UPSTREAM: Bluetooth: L2CAP: refuse __l2cap_chan_add if chan already has conn
+f181319b13edc6e68c367bc247e36bc255097483 2026-11-10 Merge android13-5.15 into android13-5.15-lts
+72212bb37ed5f4d6cfc6ddb51a5e71c2363a5bbb 2026-11-13 Merge tag 'android13-5.15.223_r00' into android13-5.15
+763e617f39acb65d036a2aec0e42a31244825b4c 2026-11-24 Merge android13-5.15 into android13-5.15-lts
+84076b0eac5fb7fa87da2bf10448d6b8204798f9 2026-11-23 xen-netback: Fix XenBus connection failure cleanup
+6c37dceb5e105ce5fc8d2deacfaf9407ff9ace66 2026-11-23 xen-netback: Zero out sring pointers on unmap
+1e2c54fd0f85e41b6cbbcaad2e64ac2271d27cb0 2026-11-23 net: skbuff: propagate shared-frag marker in skb_zerocopy()
+0152126adb40f1ca21caf1e4616f526f142caf7a 2026-11-23 ksmbd: wait for negotiation before receiving another PDU
+cbd964763fad80b5fb6a2ee40783563933e8083f 2026-11-23 mm: call the security_mmap_file() LSM hook in remap_file_pages()
+a7a7cc8fefb1653e93bbbd8448450bc89d2c56c9 2026-11-24 Merge cbd964763fad ("mm: call the security_mmap_file() LSM hook in remap_file_pages()") into android13-5.15-lts
+4b773c7d3dd5d78d8d1f8deedca01e10d1972db5 2026-11-23 mm: split critical region in remap_file_pages() and invoke LSMs in between
+da4ce28d3c05185e6ba5455371ff97f6d52a3668 2026-11-24 Merge 4b773c7d3dd5 ("mm: split critical region in remap_file_pages() and invoke LSMs in between") into android13-5.15-lts
+f27c07251a5c0eb3da39456ec62de31307407bd8 2026-11-23 libceph: bound mon_command ack decode to front len
+15e0477dba37b3ada90c8b7cbeef231caeea746e 2026-11-23 media: cx88: Disable PCI device on MPEG initialization failure
+5133b8c5b458cbbd697900c267e72251bd1682ab 2026-11-23 media: em28xx: reject audio endpoint with zero packet size
+9cbebcd98e74f3fd9f931c7425f28e007e9a896b 2026-11-23 media: go7007: only set audio_enabled if go7007_snd_init() succeeded
+1adaa73907eea3ce3e189de28867c3cfb73d099c 2026-11-23 net: ipv4: add zero check for snd_cwnd_clamp
+113e14871483f3ba7e705de75e18f9f0a9a8c846 2026-11-23 net: usb: pegasus: do not advance rx_skb->data on dropped frames
+6f79eeab76fcc22082996235e6ebda80959744ac 2026-11-23 ocfs2: drain quorum work before removing the cluster
+97ed524d264baebc632e381422585f95cf8cb4c9 2026-11-23 ocfs2: pin owning modules for open debugfs files
+21b520d7a19ee3a5b64d2a3e914993fe653a22a2 2026-11-23 ocfs2: publish the filecheck owner before adding sysfs attributes
+f631264cb36f6e103a1d6f793384fab7479eab70 2026-11-23 thunderbolt: Do not RPM complete unrelated subtrees on unplug
+055916a23bd7ca32604df646384399680b53b622 2026-11-23 wwan: wwan_hwsim: Pin module for debugfs file operations
+0fc847cbb7d214dd05e73ed885bd3a243185b9e0 2026-11-23 ipv4: start using dst_dev_rcu()
+7e3de296af465b65fb941133459dcbdedab7f497 2026-11-23 netfilter: nf_tables: fix use-after-free in nf_tables_addchain()
+dcaa7a13b51a7f92adc8a8360d618993056af69a 2026-11-23 KVM: nVMX: Put vmcs12 pages if nested VM-Enter fails due to invalid guest state
+b7476116f21c8d6707779c53f54fd621a62ab0ad 2026-11-24 Merge dcaa7a13b51a ("KVM: nVMX: Put vmcs12 pages if nested VM-Enter fails due to invalid guest state") into android13-5.15-lts
+5841e6eba8363f788f3331f10d23ed0cd4f4b355 2026-11-23 net: dst: introduce dst->dev_rcu
+1409db0d7bc1dae00b991c3e389164bca1113551 2026-11-24 Merge 5841e6eba836 ("net: dst: introduce dst->dev_rcu") into android13-5.15-lts
+d9e753db7344874f2017d61ef89ed7c227b0d7cd 2026-11-23 ufs: fix ufs_read_cylinder() failure handling
+9b5f7f181bfc28d5f9e839980d86ed2c7c6ecee6 2026-11-23 media: usbtv: drop redundant device reference
+dfc4acc8a05ae8fec335d4425696e3db2dfc6a83 2026-11-23 media: usbtv: fix null-pointer dereference on disconnect
+b3f78fa60d4be346df7d5dfcbde7a3c05a7a1975 2026-11-23 xfs: reject out-of-range attribute value lengths in xfs_attr_copy_value
+e16b8078e804cc190e7f03bdfc0569595b541238 2026-11-23 xfs: reject remote xattr entries with an out-of-range value length
+90136b5e0b144e6e08e57b08d1c7821c8d35cd89 2026-11-23 xfs: check for fragments when full-extent sharing matches
+41419ce57e60c4125b915eba63d76d4489801183 2026-11-23 xfs: only written file data blocks can be shared
+c5a792b274df94246382d0a8cd8f93a0fcff3fe6 2026-11-23 xfs: opportunistically skip btree block checks
+0d2e412abd1670d9abdd9de625728c219f29f099 2026-11-23 xfs: propagate errors while checking null siblings
+5ca2efa9b3448d5ff499f05fb7475d7ad191aac9 2026-11-23 pNFS: Fix CB_NOTIFY_DEVICEID CHANGE to consume ndc_immediate
+f005c53cabb36b3c71293ec517fbaa7b2ab8f937 2026-11-23 pnfs/blocklayout: Complete a device upcall only on its own reply
+ca46d7173b4d8cf2e5de3720e79208dad3008293 2026-11-23 pnfs/blocklayout: Complete a device upcall when the pipe is closed
+d6ce4540161936db5308864eb272c8a3857eb841 2026-11-23 NFSv4.1/pnfs: suspend pNFS on NFS4ERR_TOOSMALL from LAYOUTGET
+3a95a8e41da6000ba52eb4fc1b894628686d257a 2026-11-23 NFSv4/filelayout: Anchor page coalescing on pattern_offset
+7a73ae3a6b3a0d37319ec9dc23bdb5906e695712 2026-11-23 nfsd: clear XDR padding in GETXATTR replies
+d887960eda2512330d7fc2fa41339cc94bca3df0 2026-11-23 NFSD: copy SETXATTR data from all XDR buffer segments
+87e59f4ba59a6315b0d3b3873a6bae226a53792b 2026-11-24 Merge d887960eda25 ("NFSD: copy SETXATTR data from all XDR buffer segments") into android13-5.15-lts
+e1f84dfc4fae9339d241e78d986473330a5c3d0a 2026-11-23 NFSD: Do not send CB_RECALL_ANY to NFSv4.0 clients
+5c357e8abf1d3664bc2d439103054abe8e802b8b 2026-11-24 Merge e1f84dfc4fae ("NFSD: Do not send CB_RECALL_ANY to NFSv4.0 clients") into android13-5.15-lts
+2b39561981d208b6c4d421aa87e889e556ab2a67 2026-11-23 NFSD: Don't complete a cld upcall the daemon has not read
+55ff12f6805a3afba9b1ee1b3b09d8e486770c24 2026-11-23 nfsd: don't modify a session slot when replaying its cached reply
+12b7b367b8d2c0d9f0adec56d209dbac26b13c92 2026-11-23 NFSD: Fail a pool_threads read whose reply does not fit
+43f06992d9c717368b3635d9a177e610cf2b063c 2026-11-23 nfsd: Fix id-to-name cache entry leak in idtoname_parse()
+41fc0b50b443096a65691b08259478f52540bc75 2026-11-23 nfsd: hold cl_lock in client_has_openowners()
+03face88e753e21f7db0aca6bc2d6da9573eb77f 2026-11-24 Merge 41fc0b50b443 ("nfsd: hold cl_lock in client_has_openowners()") into android13-5.15-lts
+a536aae5103338c67ec77224cee101fabc780b0b 2026-11-23 nfsd: honour client-provided attributes for NFS4_CREATE_EXCLUSIVE4_1
+85d33b89c2d8de4190083097ef59cd9dadcc5499 2026-11-24 Merge a536aae51033 ("nfsd: honour client-provided attributes for NFS4_CREATE_EXCLUSIVE4_1") into android13-5.15-lts
+4ebc9aed3fb7326daad7e7b336bb17b9d41b91d2 2026-11-23 HID: cp2112: validate response report lengths
+3f26037dfc92ce59c80a5ef9609c67653757a311 2026-11-23 HID: elo: reject short touchscreen reports
+06a7f74be3e1bd1194ed068a92a769d17ea75c7e 2026-11-23 HID: logitech-dj: validate unnumbered keyboard reports
+be58f1ccf23a2692c06386be8f0dbb51f454518e 2026-11-23 HID: mcp2221: validate response report length
+a4d7231da151ec42e10510a7e7ecf60a64175929 2026-11-23 HID: picoLCD: check for fb_deferred_io_init() error
+9234b9520d94c03a875bbe121be968c0349707e7 2026-11-23 HID: quirks: Always poll the Anne Pro 2 with product ID a292
+6eae617dd771a5ce0887f343aed6e8751a342ee3 2026-11-23 HID: roccat: isku: reject short button reports
+5236e70351b17978fd6961528b6e224eacdd6461 2026-11-23 HID: roccat: koneplus: reject short button reports
+7d7dc63305cd7d7996f0fc8c58923d23a302a325 2026-11-23 HID: roccat: konepure: reject short button reports
+c0224e0fa6d9c9bc4a14b3a93cbde584fecd067a 2026-11-23 HID: roccat: kovaplus: reject short button reports
+2b02fc4e5e4a3c6e58d8d9848c72f8773f15ebf8 2026-11-23 HID: roccat: pyra: reject short button reports
+ee469a7573d77d60a38dd3744e7c591fff3b51b7 2026-11-23 HID: roccat: ryos: reject short special reports
+55b3fdbc298235ca247d1730ad7e09fe074a10e9 2026-11-23 HID: roccat: savu: reject short special reports
+fe40da67444ab8fc3e4852d09656388d99fc84e2 2026-11-23 drm/amdgpu/powerplay: Align get_tonga_state_array() header with prototype
+624ae3a430ee384846ccaec1a574d7f96bdc919d 2026-11-23 netfilter: conntrack: always lower timeout for non-closing RST packets
+43f0727b2a3a79607e8bc2daf2e5fcc02b571f76 2026-11-23 tun: Require CAP_NET_ADMIN to attach to an ownerless device
+6d9bd792f0aedef467fe76430a2c5b8d19de5a0d 2026-11-23 ksmbd: validate security descriptor offsets before pointer arithmetic
+6c5b5d5c3433c463480ea13c7ffbe1d2c99b33a7 2026-11-23 smb: client: fix early procfs exposure race
+6f879d12f5f6414b3bab55cbafebedaca1a87cc4 2026-11-23 smb: client: do not pass a NULL buf to is_oplock_break()
+5ca419582e7681060c6e3ae10849e6524b1d9768 2026-11-23 net/sched: sch_teql: fix use-after-free on lower qdisc drop
+c8a8a5a2313d1c8826747bf229495fcdeeda7b02 2026-11-24 Merge 5ca419582e76 ("net/sched: sch_teql: fix use-after-free on lower qdisc drop") into android13-5.15-lts
+5ae6b6c587cea50acf1f39a815906422e607eb68 2026-11-23 driver core: fix parent lock use-after-free on USB disconnect
+b2cfb7bb9f856147b668685bd04838a6e6202d9d 2026-11-24 Merge 5ae6b6c587ce ("driver core: fix parent lock use-after-free on USB disconnect") into android13-5.15-lts
+852ff8af1945ee752cf189473a539b4df72712a7 2026-11-23 power: supply: ab8500_fg: Report sub-percent charge changes
+1c8130b162ab6637644cb4eda6d0ba9513299410 2026-11-23 perf: xgene: initialize lock before requesting IRQ
+34435159b1ab88767809def90bc4321d5bc62e95 2026-11-23 svcrdma: Grant credits from the clamped sc_max_requests
+08aeea514d1d7f75cf5d879baded6aabf8f4bdb5 2026-11-23 floppy: don't store a stack buffer in timeout_message
+9e52bceb761ee384c14279e170909d595c15a3ce 2026-11-23 floppy: return the drive state flags from the 32-bit FDGETDRVSTAT
+a73dfbf10dd2e3be0ba52fce4aaf4e3f9c39885f 2026-11-23 wifi: brcmsmac: Adjust txpwrindex value in nphy_ipa_rxcal_gaintbl_2GHz
+6fa7a245a6b3df2134b61ed00f19e24b7b33fac5 2026-11-23 resource: fix lost wakeup when waiting for a muxed region
+09eb8f3d5fcba39cc44a09a774d5653d0aad2445 2026-11-23 fat: fix fat_ent_write() for reverting the value
+060ac88055da7a9e4047acb1f1b68e2e7a803605 2026-11-23 fault-inject: fix dentry leak
+891f0110c4673802cf5b2923dfe252f53e60adeb 2026-11-23 USB: gadgetfs: do not WARN about excessively large memory allocations
+ac1aa784ef3e40fa3a5b8afbe41656dcb87e57ea 2026-11-23 ocfs2: exit recovery thread on mount error path
+565b4f2f115e375ad94815284ed7904f030badef 2026-11-23 ocfs2: free replay slots in ocfs2_recovery_exit()
+87e78a009a502443aeb5197d01c0d22ba1a322eb 2026-11-23 ocfs2: skip uninitialized lockres in ocfs2_mark_lockres_freeing()
+14be29411927d4724b3ebe42c30f6d01e3fe264b 2026-11-23 wifi: mt76: mt76x02: validate TX-status rate index before mac80211 handoff
+35d61b6e8619795f6df663ad3e8e162a1e9515f2 2026-11-23 wifi: mt76: mt7615: do not tear down BSS/STA state for monitor vifs
+c8b50dd730ff1a2d15382355108dbf3f6c61b1e9 2026-11-23 wifi: mt76: mt792x: fix UAF in SDIO TX path when out of memory
+26452d37b2326ae43fe4dcbbf00d4f151490c4ca 2026-11-23 wifi: mt76: mt7615: cancel reset work during unregister
+dd3588724dbe86fe92080d35a4a66c4a984508ff 2026-11-23 wifi: mt76: Fix of_node reference leak in mt76_get_rate_power_limits()
+c30abe0199329a8a039b556613084a7b84b9b331 2026-11-23 clocksource/drivers/fttmr010: Fix clk reference leak in error paths
+43eeabc57d45ba85625b3d0d477e595d64484ac1 2026-11-23 clocksource/drivers/digicolor: Fix clk reference leak on request_irq failure
+62d96044c4e694b45beb546c1cd72c1cd280bd67 2026-11-23 aoe: pull in the headers each received packet type reads
+2d14662a22b1c9d675e3a768f9933505f3377e1c 2026-11-23 PCI/sysfs: Pass the device name length in UTF-16 code units
+b7f40a7641e87c9995b8094c96a264c2676a9ef6 2026-11-24 Merge 2d14662a22b1 ("PCI/sysfs: Pass the device name length in UTF-16 code units") into android13-5.15-lts
+ed70c92b58ab28d4e448b9d5f191e989e1f420a3 2026-11-23 fanotify: report names longer than NAME_MAX
+9cbac81330330b631e57e73b74f088390f7ab337 2026-11-24 Merge ed70c92b58ab ("fanotify: report names longer than NAME_MAX") into android13-5.15-lts
+29c71f907b45b4e718b7e2de5afdab9fabc06e1d 2026-11-23 debugobjects,locking: Annotate debug_object_fill_pool() wait type violation
+431c3accf38237fe362395de6431738fa03e1de9 2026-11-23 debugobjects: Use LD_WAIT_CONFIG instead of LD_WAIT_SLEEP
+1a170c0166ad01ffa37df3b3daacc1a3c57ef23c 2026-11-23 pppoe: delete session hash entries by pointer match
+7331e13876d35d8a14642d467d59cd95ee50d415 2026-11-23 xfs: allow softlimit with no hardlimit in quota scrub
+d04b7f8b2dd119d931ee6bd0387523ae7e456650 2026-11-23 xfs: rescan the AGs if incore delalloc counter is negative
+61df201f1ccfdc88581d94e0b946d8862bda51ca 2026-11-23 xfs: reject absurdly large xattr value lengths in xchk_xattr_actor
+83cb680ad9154a3ebf1a22b793b6932e1abc7c47 2026-11-23 xfs: bound da-node entry count against the correct geometry
+f6328c67fdba3998958f8a897eb6757633b7cdbd 2026-11-23 raid6: add missing vzeroupper to AVX2 code
+2bd41ce37dcc3da574f015fa826703d8190413f7 2026-11-23 xfs: always report scrub errors in tracepoints
+65c4db81d1a7e94ce8784f6a13dd6ea20f030d03 2026-11-23 mtd: rawnand: ndfc: use ioread32be/iowrite32be and allow COMPILE_TEST
+ffaab6b72d96ccc5d70d1b129fe2020354acf7c7 2026-11-23 mtd: rawnand: ndfc: add CONFIG_OF dependency
+a0bc369b3628d8efb106794ca3bf2f6687e9e969 2026-11-23 mtd: rawnand: ndfc: fix gcc uninitialized var
+d72b01308055291841ff801b44526e60f26fe705 2026-11-23 mtd: rawnand: ndfc: use devm_platform_ioremap_resource()
+1c28fd0d1f6204411ec9423bcbb5ee5e2f4edabb 2026-11-23 net: bgmac: enable interrupts only after NAPI is ready
+bc52d2801412cce4713a25dfc84fc3efc27de6d7 2026-11-23 spi: zynq-qspi: fix address buffer corruption and support 4-byte address
+ddf4e41f95f71978c43fa78541da867ca68e5e1f 2026-11-23 s390/vmcp: Initialize full session info to zero
+8b960600223b27487ab9f134e53ab71ecb1a1476 2026-11-23 jbd2: don't advance j_fc_off before the buffer is recorded
+4779e14965a5c193c2053cb3e584f281fb478619 2026-11-23 spi: bcm-qspi: reject oversized dummy bytes in mspi exec_mem_op
+725ef3f4dbad61bb8e07a41726a7962d605fafa7 2026-11-23 pwm: tiehrpwm: Clear period on disable to allow reconfiguration
+4e3c8a70154ece659edc1c4bdac0d46a63271d9a 2026-11-23 ALSA: usb-audio: Don't try to submit URBs after disconnection
+31b0635aa346d8cd0dd50f9c563c0a62255d0679 2026-11-23 media: require two-byte Cypress type 04 records
+51901309b4647fc27ec72c847c4b35d78b8af484 2026-11-23 media: adv748x: Fix endpoint reference leaks on probe failure
+6aae817df65cce0da001fa362f798b1814152c3a 2026-11-23 iio: pressure: dps310: fix CFG_REG bit definitions
+c5453ee719cdb222fab8306f48324eacf34501b4 2026-11-23 media: mediatek: jpeg: Avoid context access after job finish
+f7b48a6daa23dada47b1c4e71e5ea8ba42ebf212 2026-11-24 Merge c5453ee719cd ("media: mediatek: jpeg: Avoid context access after job finish") into android13-5.15-lts
+eba498d2ad3008f2b5658cb6165f5b381621f2c3 2026-11-23 NFSD: Resolve the recall-any mask names in the trace format
+077f4b88cf6ed53cab2bb6c6734495d6c4825975 2026-11-24 Merge eba498d2ad30 ("NFSD: Resolve the recall-any mask names in the trace format") into android13-5.15-lts
+267006b770dc1ff8fb72eb1eec1c8181b14e62c1 2026-11-23 hwmon: (pmbus/q54sj108a2) Add missing NULL pointer check
+a5ecd3828a1a2f222555abeb7abc49a2740fbcf3 2026-11-23 KVM: x86/mmu: Conditionally resched when retrying gPTE walk on A/D update failure
+8871ec66b296bf14f0c096efee42c65990a30b7f 2026-11-23 KVM: x86: Conditionally resched when restarting REP string emulation
+f0f8aa94ca2e5375c588fdc4328812b489c38c71 2026-11-23 KVM: nVMX: Process each host MSR entry at most once when unwinding failed VM-Entry
+a61e3c8aee26449b6701efa9dbc0f90422be5918 2026-11-23 openrisc: export __mulsi3 for modules
+cd5b1b2c797ba1672d126c238314de0effcee9a9 2026-11-23 ocfs2: find the xattr entry again after defragmenting a bucket
+b38342e173b6011b38349618d4925567e71d949c 2026-11-23 ocfs2: find the xattr entry again after converting a block to a bucket
+593d7d770b0cb43ec2706d0cc70e69936bd4bea0 2026-11-23 ocfs2: do not index before the entry array when dividing an empty bucket
+331ce416db225d66a83b02e4fbc8424850a266ac 2026-11-23 ocfs2: do not read the entry array of an empty xattr block
+2d660bcd138f2269d054c86563d6f44d138ff8e5 2026-11-23 fat: hold truncate_lock in fat_write_failed()
+a55c9b705e600e2d9771368c868882bf0ef2a042 2026-11-23 ocfs2: keep locking_state within the cluster connection lifetime
+63bd79bef4f23956aa3c2447e9260f24cdc6f344 2026-11-23 ocfs2/dlm: serialize migration MLE cleanup on failure
+9fcd5b26277d43163f72ec4a766571bff7c0ef3f 2026-11-23 ocfs2: stop recovery before shutting down local allocators
+d54c9f58305031bd09bdec135838a1bfb0586283 2026-11-23 ocfs2/cluster: unlink socket containers before releasing resources
+56e40079f679e64c09984a4f5cfbd0582fa4d736 2026-11-23 ocfs2: wait for filecheck kobject release after a failed add
+90cf07b0e2d827e7ae1b34cf8b2f337332f67b1e 2026-11-23 xfs: fix temporary cursor leak in btree shift corruption paths
+4b3771f062438f6a9086baef5395656c2eae6d60 2026-11-23 net/sched: sch_qfq: prevent aggregate self-replacement
+5b7d5ce534029dc097f9d6f2f6be5aaf1ae3c4aa 2026-11-23 drm/bridge: nwl-dsi: Cleanup endpoint mux control selection
+ef6613f46d2117f471a0d8357d0b6aa04ddc9e12 2026-11-23 drm/bridge: nwl-dsi: Limit LCDIF specific sync override
+ce7a2483dab8b5933502b0a8b8600056d581ebc8 2026-11-23 inotify: do not coalesce rename events
+bf910c1c3d0fc944a7bad45c2eca7b623a707fb2 2026-11-23 block: Return the soft block size for compat BLKBSZGET
+e200378991258a41ec3cad61422cdb94265f6ab5 2026-11-23 xfs: fix wrong compat fields in xfs_ioctl32_bstat_copyin()
+90d911857998cec57703ee0b222fe61713a0758f 2026-11-23 xfs: clamp a pNFS LAYOUTCOMMIT extent before computing its end
+bddce9ea41ffab37e71b7a668eceed515a3c4b3d 2026-11-23 xfs: clamp the pNFS layout range to the maximum file size
+a7be32b3e7076bdca92b51d17334099bc9b77cfc 2026-11-23 can: dev: can_put_echo_skb(): free skb on invalid echo index
+2e59d91915eb1ae325a8bf88c0068fcbbf94109a 2026-11-23 can: isotp: check the return values of can_rx_register() in isotp_bind()
+ff1b8d32190da9de56be4055324da880787feca7 2026-11-24 Merge 2e59d91915eb ("can: isotp: check the return values of can_rx_register() in isotp_bind()") into android13-5.15-lts
+a7b9ee38001d310626a247c6341e136395cd1a79 2026-11-23 can: proc: reset pkg_stats atomics individually
+cfb4a52badf3ce8916b2f20e3afb14a3d57f8067 2026-11-24 Merge a7b9ee38001d ("can: proc: reset pkg_stats atomics individually") into android13-5.15-lts
+245be2e3cc075c37589ce3460c487a57e31d7411 2026-11-23 can: proc: skip stats calculation after reset in can_stat_update()
+95a43b19089922aa0de9ff1707618750785ebba0 2026-11-24 Merge 245be2e3cc07 ("can: proc: skip stats calculation after reset in can_stat_update()") into android13-5.15-lts
+31041d36272c74903c2edc79c709adacc3efc532 2026-11-23 ALSA: line6: Reject capture buffers smaller than two packets
+07e92793ea93792ba387458ad20d5579536dae70 2026-11-23 ALSA: caiaq: free the EP4 URB when input setup fails
+2ae93a0781fc6855e9e3f9e4dd1a23b55f24040f 2026-11-23 ALSA: usx2y: Require a buffer of two URBs
+df1f1a0c808f4ef43c4fdd03d7e79f062d46ebce 2026-11-23 ALSA: usx2y: Guard the playback copy
+6f9fffc0b39a972e6040f340fff63bcd39cc3389 2026-11-23 net/smc: don't spin in smc_rx_recvmsg() while a pipe holds spliced data
+2399609bc603c91752756fac1fd5548b775d9582 2026-11-23 net: count last skb of each sk_backlog pass in __release_sock()
+5cc6e93d6d83c61a4fe77bdd3e8b37a469f9b997 2026-11-23 net: ethernet: ti: am65-cpsw-nuss: Enable timestamping of unicast PTP packets
+6f564c7ccb8ba741ca1fb36cac1dabf288a4e0ce 2026-11-23 drm/etnaviv: Flush the tile status cache through both the PE and BLT
+762315609f9695d983c43a6031a487693b5cb780 2026-11-23 udf: don't let the extent type hide an exhausted free-space table extent
+1a7bd0ef5e4f14eee1df77438fecb6e874a410a5 2026-11-23 MIPS: mm: Fix the cache error vector jump for XKPHYS kernels
+fe3a64ca3d4b0fadbb040dc31dad9bd5ab2ae8f4 2026-11-23 MIPS: sgi-ip32: Mask MACE PCI interrupts in CRIME only
+672120d73a8b274d03f65556faab4f7c77c3e5ac 2026-11-23 MIPS: sgi-ip32: Leave MACE PCI control alone in config accesses
+0f23b3f0492f147d27d091650207d3ce7c99918d 2026-11-23 nvmet: bound the traddr and trsvcid configfs writes
+56301c68a590b23b6761aac54b32c5d6fb557b57 2026-11-23 perf/core: Don't send SIGTRAP after exec removed the event
+37de7cac4e12dc842f3707c65d20e69e4b82e960 2026-11-23 x86/nmi: Ignore negative NMI handler durations
+83f4a7a6d0ed07374b80d963abc6a4e06661cb16 2026-11-23 arm64: kexec_file: Fix elf_headers memory leak in retry loop
+228e63232aa8d19f363050a648cf0be0462d58bb 2026-11-23 x86/boot: Fix off-by-one error in sme_clear_pgd()
+9a5edf784cdbccd47ffffb049040bd14e1482759 2026-11-23 ata: libata-pmp: disable the SEMB port on Marvell 88SM9705
+7678720471f4e1812c2a2d8ac81a6b8b0518d647 2026-11-23 can: replace ARPHRD_CAN type checks with can_get_ml_priv()
+dbf57b99e1fc43679d3e3ba6aacb1a9858462302 2026-11-23 can: protect the receive lists with a per-device lock
+5134f282c7c65a1e44a975bb26fe5c022d9625de 2026-11-23 ceph: clamp the inline data length in ceph_fill_inline_data()
+8168a93e0f68cbd14722bd129470fcf38a0026c8 2026-11-23 arm64: sdei: Run the event handler on the kernel vectors
+6b0e6363ec642ec05a12b485a2cbdcf8dc9cc1ee 2026-11-23 arm64: sdei: Preserve the interrupted context's exception registers
+14df6ac1cc410f5fa3cce9003ae5c9f081305959 2026-11-23 microblaze: Use simple memset implementation from lib/string.c
+03fe6765aa171810b36990aeab9618eee5911771 2026-11-23 microblaze: Do loop unrolling for optimized memset implementation
+8cbfd66afe5149b34d0e250e370723bece12f84d 2026-11-23 microblaze: restore the ABI argument home area below pt_regs (PTO)
+d1dabfbcbc6993baec60925bf4d02d0cd597e479 2026-11-23 HID: wacom: Fix Use-After-Free in wacom_intuos_pad
+48ecba8b326732cb24f698bd85285ac46471013c 2026-11-23 HID: wacom: Fix Use-After-Free in wacom_bamboo_pad
+4524689671056f44afcc9c01bc45fa43b4002da3 2026-11-23 vxlan: Stop rejecting dynamic FDB entries with a nexthop ID
+12cd82565f4a3412711c6dbc9ea5c204baa41af6 2026-11-24 Merge 452468967105 ("vxlan: Stop rejecting dynamic FDB entries with a nexthop ID") into android13-5.15-lts
+3ead281a111d856e7aec3e7f701046dee5c79035 2026-11-23 mm/damon/core: move static variable last_nr_regions to damon_ctx
+d431702a198372ad36d0e534d6521ed804d70bad 2026-11-24 Merge 3ead281a111d ("mm/damon/core: move static variable last_nr_regions to damon_ctx") into android13-5.15-lts
+61f76d2a9244e103f4eb749e0b001bf9ac5ecec2 2026-11-23 can: raw, isotp: copy socket options outside of lock_sock()
+c0266267cd9581a1e540e4868408fb5cd9b502c8 2026-11-24 Merge 61f76d2a9244 ("can: raw, isotp: copy socket options outside of lock_sock()") into android13-5.15-lts
+da24281e7f8e3b741ea906395d218e995a3cbbc4 2026-11-23 ata: libata-scsi: reject data-in commands with a data-out buffer
+95eeaa8ab8e7ee32bbda1dc0ab5fad01fd320448 2026-11-24 Merge da24281e7f8e ("ata: libata-scsi: reject data-in commands with a data-out buffer") into android13-5.15-lts
+29738a6aca06e434a502efc3d9eb9ea8d08daf74 2026-11-23 fs/ntfs3: validate the EA value length in ntfs_read_ea()
+9bcb39803f65ce8776278021d19527472a2badf6 2026-11-23 usb: xhci: Fix bounce buffer overflow
+2331fbac2db151ca69d475d8f2bbdee121249a13 2026-11-23 platform/x86: hp-wmi: fix heap OOB read and memory corruption in hp_wmi_perform_query()
+84c6759990a10e71be2afd5ca0a53561579566ce 2026-11-23 ALSA: usb-audio: Bound packet copies by the PCM buffer size
+69c910bbaa40579febd0f8d4e1bad52a28475f58 2026-11-23 mm/hugetlb: unmap the page where the other VMA maps it
+965aba80db97695fa94ccb07cb5a61e306500f51 2026-11-23 ipmr, ip6mr: validate packets injected into the register vif on xmit
+a92d760c0eb19b8a826ff2a31ff900788e482208 2026-11-23 loop: check for read-write open mode on LOOP_SET_STATUS in lo_compat_ioctl()
+fc1028780177b972fc55ade3fb480792c64e8b29 2026-11-23 mm/page_vma_mapped: continue past nonmatching huge PMDs
+2ea9d1df094b523be2226352b3bf7b491663b42b 2026-11-23 splice: report related fsnotify events
+1279e71af93babbda069f22b85f93ffc63725c73 2026-11-23 splice: always fsnotify_access(in), fsnotify_modify(out) on success
+3c90f154220720b409e243e2cc94534c42e912f2 2026-11-23 splice: avoid stale f_pos writeback on error
+bce4f04edc756f910ce1b87f3a505e6f2aa3da44 2026-11-23 ALSA: control: Fix UAF in snd_ctl_elem_add() on card disconnect
+fb10875cfa95eb828ccdb3a4d69ffa00d30498df 2026-11-23 mm/madvise: fix data loss from MADV_FREE on a KSM page
+ef2aebb0543a20d1ee42ac95483eb54fc8457e88 2026-11-23 ALSA: hwdep: Serialize DSP load requests
+5f07a3154e83c8429fc6604bd3b3cf81912fed8a 2026-11-23 drm/amd/display: skip pre-flip post_update on DCE
+60ecdae0f983b10ba091a163592eb3ce4c47f2df 2026-11-23 mm/migrate: untag addresses when querying page nodes
+a4104b77c4566acf47d70fd06d082bbc04a025c2 2026-11-23 x86/init: Initialize wall clock in get_rtc_noop()
+a515bf3a9e6a80b41642c757a43f81a3fe50a436 2026-11-23 drm/nouveau/pci: use config-space MSI rearm on MCP79/MCP7A (NVAC)
+3ef4b50dc9678af3a212df9a0ce556d0d28aa189 2026-11-23 udf: validate the device specification EA before using it
+0c7ee524813a07fd97056733926d29c95b73bf25 2026-11-23 hwmon: (tmp108) Fix jiffies wraparound in conversion-ready check
+e3213bc8f9e0edf5c1455b0f2feacf0e3aa5b046 2026-11-23 dmaengine: qcom: bam_dma: Defer IRQ trigger type to device tree
+2f6764f72911f7fad6e27c9cfdf76b52ebf77777 2026-11-23 dmaengine: qcom: bam_dma: free interrupt before the clock in error path
+6782d8fe71742f56ebeee2559be7931e52dd1e4a 2026-11-23 nilfs2: correct return value kernel-doc descriptions for the rest
+2bc40fd80bddd495e8bcdab552a47db4f6c0ba0a 2026-11-23 nilfs2: ignore non-fatal signals during synchronous log write wait
+b98a9d9d8187e8ec047f0566a39d95d9df83d8fc 2026-11-23 ASoC: stm32: i2s: remove irqf_oneshot flag
+fd5cf81fca8a805e268ce5dd07365de2bf94d2ac 2026-11-23 ASoC: stm: stm32_i2s: Drop redundant error messages
+20fb0dd522455ff29e69d5042955a243e1bf7d87 2026-11-23 ASoC: stm: stm32_i2s: request IRQ after regmap initialization
+aedf557c60a8ae8c369aa1cc8fb297ba17ba5f01 2026-11-23 media: vpif_capture: Fix i2c adapter reference leak in vpif_probe()
+9a920016f237d4977ccba563f8dc1fc5455c41bd 2026-11-23 ata: sata_inic162x: remove dangerous broken driver
+fc8deddd22d8625714dae0735d307442c7f841e1 2026-11-23 mm/madvise: use folio_trylock() in the cold/pageout PMD split
+a273f911e9b041f1048c9c033e3ea11f10fb329d 2026-11-23 ALSA: line6: Handle period elapsed calls outside the locks
+220c44c95347bd8885faa5d58a108571b6da0b5a 2026-11-23 PCI: rockchip-host: Do not attempt 5.0 GT/s retraining
+8f86283856882d4e15b54d889b1c35a6c70c28dd 2026-11-23 f2fs: return -EIO for a lost inode block after cp_error
+593caaab5408ce060580d2848da3bb5a57a37430 2026-11-24 Merge 8f8628385688 ("f2fs: return -EIO for a lost inode block after cp_error") into android13-5.15-lts
+9d41daf834047c10ff4607c4636a80a72aa1662f 2026-11-23 KVM: arm64: vgic-v3: Roll back assignments from the new region
+9cc37377b03b61bb2a50d8b770d432ad40c37bcc 2026-11-24 Merge 9d41daf83404 ("KVM: arm64: vgic-v3: Roll back assignments from the new region") into android13-5.15-lts
+96b95a943bb3c18bb970ce627f5243d340438c88 2026-11-23 mfd: twl: Remove platform data support
+b7c792de9ac4823113c00e356ed3f5422f8ded02 2026-11-23 mfd: twl-core: Use i2c_check_functionality as boolean value
+675b0bdbf9621428dbfc84128dc829757c7513da 2026-11-23 mfd: twl-core: Unregister the auxiliary platform device on unbind
+c027b3048ffccc1d3b92afc9f5b45f52e6d16c00 2026-11-23 ALSA: hda/hdmi: clamp sad_count in ELD proc write handler
+d6de6c80bb0c589be6a330d58770ca371d4daed8 2026-11-23 Bluetooth: hci_core: Move all debugfs handling to hci_debugfs.c
+c98af334205cb786026a116b08254d49bcac7610 2026-11-23 Bluetooth: hci_debugfs: Pin module for debugfs file operations
+0ae29e4fb90f019ac88672e6a268ef76de47b22f 2026-11-23 iommu/dma: Catch scatterlist length overflows
+a0a77f7e56eafa6da1a739a224afca9559b7b05f 2026-11-23 mailbox: altera: shut down RX polling timer on channel teardown
+810c9803e1eb596ab4347c7d3cce622754899799 2026-11-23 platform/x86: asus-wmi: Serialize WMI method evaluations with a mutex
+dc175f325ad7af6b0b080dbe42759a1ed216ee3c 2026-11-23 mm: disallow ioremap'ing ordinary RAM in generic_access_phys()
+de1140a7619e6d056378fc2dccc1a5bc54d3572e 2026-11-23 cxl/acpi: Check ACPI companion before use
+ad3402197df6da2241a581b822329d3c98905e62 2026-11-23 KVM: arm64: Move IN_GUEST_MODE ahead of state being loaded
+d0df8ad4e32a32f20ff96c852b7bb0370887d726 2026-11-23 media: rockchip: rga: fix clock cleanup
+8e5120660fdafcc4fc33d13ed922890bc2320374 2026-11-23 media: rockchip: rga: use clk_bulk api
+2aefb26c4fea2b15f9256d31fa3c5b5401b9068b 2026-11-23 media: rockchip: rga: quiesce IRQ before releasing m2m state
+aeb9ab8009b5c4f44c8aa06033586d3b4cb4a052 2026-11-23 fbdev: core: Initialize modelist in framebuffer_alloc()
+bf9a9b98653c9308e85e79ac386962aebe9b3be7 2026-11-23 s390/pci: Add error cleanup in zpci_directed_irq_init()
+8493740754194ad53d4f636bcb50336bcb1a8d8f 2026-11-23 ALSA: mpu401: shut down timer before freeing MPU
+8c0d59fd1402c989fe6ec1ab3a015b3e2974862d 2026-11-23 net: skbuff: don't BUG() on a bad csum_start in skb_copy_and_csum_dev()
+285d1c6b362d20f0677ef3dd1ddff2672d198d9c 2026-11-23 f2fs: remove mappedtodisk flag usage in mmap write path
+f3fca3b67fb6b699d1485b682cd57cb461ad9c30 2026-11-23 serial: sc16is7xx: declare MCR and IER as volatile registers
+9309382c9670622397e185265b9f4a48d65c23fd 2026-11-23 virtiofs: add FUSE protocol validation
+0c16df0169b9781b1c404c2cbf921210f98c14f8 2026-11-23 virtiofs: validate fixed-output response length
+eb4334c7cebb4812126bc5dbb8e91c4d63b3d784 2026-11-23 mm/memory: constrain generic_access_phys() to page boundary
+0b818b9d0e2fb4ade043a4d3ff402cef3cdf7f25 2026-11-23 mptcp: fix MP_CAPABLE token migration when cloning reqsk
+e944a16d8eae4bd1c674c216605f8dcabfc3a1d6 2026-11-23 irqchip/imx-intmux: Convert to platform_driver::remove_new() callback
+f08ae182936e385d9740dde8c5fac23563d129e0 2026-11-23 irqchip/imx-intmux: Fix runtime PM teardown on remove
+1bd3dd5d3572cd2158bac3b71605b41fa552c733 2026-11-23 xen/pcifront: Drop pcifront_common_process() tests of pcidev, pdrv
+775ef9c6f0323f84de8c111e31cdb68e5fa2fd4f 2026-11-23 xen/pcifront: check that an AER callback exists before calling it
+1b02b983fa0c376fbc5c924868bc5cfdbe6a68cf 2026-11-23 PCI: rockchip: Drive at 2.5 GT/s, error other speeds
+a799df8a618f8dc59b33e53368942f88ddc10610 2026-11-23 soc: fsl: dpio: Free the IRQ before releasing the I/O object
+5b82de4651f4c0a6c94d780c555d8a63acacde61 2026-11-23 nilfs2: force clear dirty state when restoring from the shadow map
+18d9dacf16841a8b9d2aa86a1974a5f4f277638c 2026-11-23 IB/hfi1: Shutdown self-rearming timers before freeing
+8d7e9f12d56a0057c9195abf1516d7f1b8956aa9 2026-11-24 Merge 18d9dacf1684 ("IB/hfi1: Shutdown self-rearming timers before freeing") into android13-5.15-lts
+fb356ce6f1578dbd85b6d013ad3ffd981e6fcd47 2026-11-23 wifi: cfg80211: Allow P2P client interface to indicate port authorization
+452002320d5b2c0f1b1bc2c4a4ee6c6afb127523 2026-11-24 Merge fb356ce6f157 ("wifi: cfg80211: Allow P2P client interface to indicate port authorization") into android13-5.15-lts
+3ea9913bfad0d865c04fee8a979f6ba6de9f3578 2026-11-23 wifi: brcmfmac: cfg80211: Report port_authorized for 4-way HS offload
+43871926a7edc599a174923d19a8e016e7d9f6a1 2026-11-23 mptcp: fix subflow bitfield misuse
+e2a2a2c2e780eac042fc12784ab123a188c5f1d3 2026-11-23 serial: 8250_exar: Clear interrupts before registering handler
+3c00b02b6ea24aa095ed528399cc24255729e5b5 2026-11-23 serial: exar: add optional board_init function
+ddfec3a8c2836c365f247d9e9b4495cf1a1b78b3 2026-11-24 Merge 3c00b02b6ea2 ("serial: exar: add optional board_init function") into android13-5.15-lts
+b7b28b63f7e58f427647a5358ecfe90adc9166fc 2026-11-23 serial: exar: fix checkpach warnings
+0d62e43fd17d863bc3f9312cb04c3952ce345973 2026-11-24 Merge b7b28b63f7e5 ("serial: exar: fix checkpach warnings") into android13-5.15-lts
+72990547fea5a865a5fb17480151826e9554d650 2026-11-23 serial: 8250_exar: store the GPIO platform device in struct exar8250
+2dcc1e351f482ea087654b77df5e88f21b3bceea 2026-11-24 Merge 72990547fea5 ("serial: 8250_exar: store the GPIO platform device in struct exar8250") into android13-5.15-lts
+9965e689045a21ee31833791e254ef044c5b9673 2026-11-23 scsi: ufs: bsg: Clear the reply buffer before use
+415b142b03b4daf770340761db1431d638d188e2 2026-11-23 f2fs: bound the SIT/NAT bitmaps by the checkpoint pack
+5c2e0990f574fe8976a58c78c173297730115dc5 2026-11-23 ucounts: Use atomic_long_sub_return for clarity
+66c61525cafd4edc42f115158384861a061c54fb 2026-11-24 Merge 5c2e0990f574 ("ucounts: Use atomic_long_sub_return for clarity") into android13-5.15-lts
+62505e0280c9e28c2c49bc3325563b5368d10fa4 2026-11-23 ucounts: Split rlimit and ucount values and max values
+fe900a249148eef74895ce1b623336376033b4f5 2026-11-24 Merge 62505e0280c9 ("ucounts: Split rlimit and ucount values and max values") into android13-5.15-lts
+08628d4548c9d3d26ef76b0fa24b427e1bd77756 2026-11-23 signal: restore the override_rlimit logic
+eab2e687222b1a3adab55c492155e643a151742c 2026-11-24 Merge 08628d4548c9 ("signal: restore the override_rlimit logic") into android13-5.15-lts
+7c9610bdd63f8f5dce3f18d83e63a2fd9e2f1b0f 2026-11-23 ucount: take the rlimit reference before checking the limit
+98fb95743c7cd7f15fa5d234441e8dd63faf988a 2026-11-24 Merge 7c9610bdd63f ("ucount: take the rlimit reference before checking the limit") into android13-5.15-lts
+c469b5b6ed441f39073e1a0c5761e85380ca51f1 2026-11-23 fuse: don't launder folios of a bad inode
+9d676d36305325bd1a49c1dd02e9e5cd121f69f2 2026-11-23 block: amiflop: synchronize flush timer before track flush
+1ad96082583e58a8b8848129ff83d4bb74d7702d 2026-11-23 leds: ktd2692: Pass context to regulator cleanup
+153547a5018726fa94e2fbe964fbf060006bac92 2026-11-23 ALSA: emux: Fix UAF of soundfont zones at note-on
+3dade2925a2c827bc882fa786d6f18028d290503 2026-11-23 ALSA: hda/hdmi: clamp num_cvts against cvt_nids[] in hdmi_read_pin_conn
+762f93fa5af1d624de0afcf5d5ca76830b2876c0 2026-11-23 fbcon: Retry rotated font allocation after failure
+46a461d1c3230d0d10946431cceba70439623904 2026-11-23 xen/gntdev: Fix gntdev_dmabuf ref leak in dmabuf_exp_wait_released()
+b14b9f590543d50f4ece4024a3240449f2970e51 2026-11-23 mm/mlock: use a long for the page count in mlock_fixup()
+8815f5221e993d16674bae18e4d7363f0c036adf 2026-11-23 xen-blkfront: Fix IO race during unplug
+6b565ea4496abb73f28e5aba003a2f3bc388e66e 2026-11-23 drm/amdgpu: reject CS chunks too large for kvmalloc()
+1368839efe1a31892206369f16db2fabb0dcf344 2026-11-23 ALSA: emu10k1: prune vestiges of SNDRV_SFNT_SAMPLE_{BIDIR,REVERSE}_LOOP support
+f6864f63baaf401f8d71a78cf9476cdd500b2486 2026-11-23 ALSA: emux: centralize & improve patch info validation
+fd5c78f29e2a41cddf37f39b059fb63dbd159e0c 2026-11-23 ALSA: emux: simplify snd_sf_list.callback handling
+d41e43dbcc289a02c1c49fc5f7b7611fb1aa5cc1 2026-11-23 ALSA: emux: Stop voices before freeing zones in all cases
+1b4a9831a4003362032dab20699947fb6431b205 2026-11-23 dm-writecache: fix REQ_FUA processing
+0bc3d418344b344497b86158c4ef1773a878ac44 2026-11-23 nvmem: rockchip-otp: Add clks and reg_read to rockchip_data
+50a81bd6a0749cd764873a59b09ca2d8d3a4e692 2026-11-23 nvmem: rockchip-otp: alloc clks with main struct
+59025431a0501712e16d8479a19541d7f132aa49 2026-11-23 nvmem: rockchip-otp: Serialize reads
+eb428c8c07f638d283fcb0cc53e8088b366ee03d 2026-11-23 hwmon: (acpi_power_meter) Fix 18.45 TW bug
+93ca74080547fcfb95c06feebe21190cfca3d490 2026-11-23 drm/amdgpu: reset SI ASIC on MacBookPros with VRAM at 0
+54ff46664a946c1dd5b6f1dcedcb0e0b92e3b6d4 2026-11-23 media: microchip-isc: do not touch WB registers when not streaming
+c70aba4b08a081cae49aaa7f94e76758b221b01b 2026-11-23 apparmor: fix refcount leak in aa_get_newest_profile()
+a17c2e823ebdf4d70490c33a82e612853de6a2b1 2026-11-23 tpm: tpm2_probe: propagate transport errors
+31963d6dd25464fcdcee734725b4fa0680a88c55 2026-11-23 gpio: pca953x: Utilise temporary variable for struct gpio_chip
+6eac751b48293d98cd639288015b214e7636a0a5 2026-11-23 gpio: pca953x: Handle direction register read errors in IRQ paths
+f70fc2186da6eaf93e22c9eb6d8cb0b14c9bdace 2026-11-23 power: supply: bq27xxx: Ensure poll work is cancelled on remove
+93f2dacedffaa04682412306d6824fc238ab5fa2 2026-11-23 fs: rotate inodes whose page cache could not be dropped
+f5a4d21e00309ef03de0e4df812d84c942e2d083 2026-11-23 mfd: da903x: Cancel IRQ work during teardown
+476c5074e3ad9c26c1e04926b1616305e4f72a5b 2026-11-23 i2c: acpi: Add i2c_acpi_new_device_by_fwnode() function
+43a4c86faae0f977e734e57ba40fddc5f1d62738 2026-11-23 i2c: acpi: Fix adapter reference leak in i2c_acpi_new_device_by_fwnode()
+49b519ebdb95850f1e932aeb02ebd56e37fcf81f 2026-11-23 fuse: don't drop destination page cache on a zero byte copy reply
+1528f83e3c5b6cbf7c92ecec3cf1f272b8fbc6f4 2026-11-23 hwmon: (lm70) Fix rounding of negative temperatures
+57fac0fff0f13f7849a9f79657cbbaacd474b827 2026-11-23 media: camss: vfe: Don't read hardware version needlessly
+0d420b3beba335f715422211700164d8768ae08e 2026-11-23 media: camss: vfe: Decrease priority of of VFE HW version to 'dbg'
+2121064b981c6f2df08cd532f70fd50251fcd60d 2026-11-23 media: camss: vfe: Remove vfe_hw_version_read() argument
+1230861dbbebb0bdd13ac23c4f155c78ff28cb29 2026-11-23 media: camss: vfe: Rework vfe_hw_version_read() function definition
+456ce759c84fb7177344ab2e701c9f2acfc9742a 2026-11-23 media: qcom: camss: Move vfe_disable into a common routine where applicable
+04c715be88729b63dfbe4e49b83d1a45aa390f10 2026-11-23 media: qcom: camss: vfe: Fix VFE reset while another line is streaming
+87ce474a260c15f70a77239ae1cd718de4320e43 2026-11-23 media: camss: vfe: Don't call hw_version() before its dependencies are met
+dc8d89acc5642304a86bf5bdf78d08ee4064c4ae 2026-11-23 ceph: fix 32-bit overflow in readdir reply count check
+83f1b7d597ac4adca749e1b9bad5c84a96ec197b 2026-11-24 Merge dc8d89acc564 ("ceph: fix 32-bit overflow in readdir reply count check") into android13-5.15-lts
+ee9bf356f2da02bf15b3dcb3a7cd7a2f419903cd 2026-11-23 fs: don't lose inodes that another LRU walker is isolating
+e4b6fbb9314b4ce21bb3720349610208e74f7357 2026-11-24 Merge ee9bf356f2da ("fs: don't lose inodes that another LRU walker is isolating") into android13-5.15-lts
+918b90d2cda7c81ae4c5e47ee1e2d24fce8914ce 2026-11-23 dcache: report a Tasks-RCU quiescent state in dentry_kill()
+6dfd44f05c02909455788a26d2e7f512a0449af4 2026-11-23 ALSA: usb-audio: Add mic resolution quirk for Logitech Webcam C200
+311c5e29178faea164012937dc8c883577e2f3ae 2026-11-23 mfd: wcd934x: Replace legacy gpio interface for gpiod
+dfe18d2e05064d395bb71f0bf7f335029c515f5d 2026-11-23 mfd: wcd934x: Fix an error handling path in wcd934x_slim_probe()
+3d2747e057ea79ef8896cde17b00675ff106954a 2026-11-23 mfd: wcd934x: set DMA mask on parent to silence "DMA mask not set"
+eaca66aef99d1e35509cd1bb6c1c3ee08307ea66 2026-11-23 power: supply: ltc2941: Fix of_node reference leak in ltc294x_i2c_probe()
+93e69fd988bfbf2a763d05845ec0d6b8a5fe2645 2026-11-23 ata: ahci: print the lpm policy on boot
+3d54093f7434222b8f43c4854dfdc94bb3b14e22 2026-11-23 ata: libahci: Free the IRQs when activating a multi-IRQ host fails
+716d242b5c9aba4ddbff4173da420e4b197e77a4 2026-11-23 wifi: mt76: mt7615: restore DBDC state after ext PHY failure
+876acde854075ac6b6414d902bd1e29d3e5407d1 2026-11-23 Input: xpad - add GameSir Nova Lite support
+0d19cdc2aba61b7c3f0f2f896a69e6b675f27028 2026-11-23 power: supply: core: Honor supplied-from with CONFIG_OF=y
+d80fa905129a25a8ad01d831d9e9a0a2f5faa65a 2026-11-23 fbdev: nvidia: Release write-combining handle on probe failure
+30184a0244fd53d6e93dc1612abc2494c224e39d 2026-11-23 Bluetooth: btusb: Add device ID for Realtek RTL8761BUE (StarTech AV53C1)
+49117f5536277424dd657fdbb72e65a7aed9cec4 2026-11-23 power: supply: generic-adc-battery: fix status with no supplier
+f09cd87c5b3ddc4fbfda40cfe2be2ffeeb9049fd 2026-11-23 media: atmel-isi: release unregistered video device on remove
+157f4742d4f4d82bc52d70fdd4178bab89c42ff3 2026-11-23 drm/amdkfd: stop restore retries on device unplug
+5f55f27ba0448eabf351ff6417b300b477eeb715 2026-11-23 lib/cmdline: fix get_options() count and overflow with large ranges
+1f1f2ce4ea2b81955e6be8a36b161838c68643ef 2026-11-23 ata: libata: Do not leave ata_host_stop() registered when activation fails
+1635deb9756e77b6d9abac28f02d9541e9375b63 2026-11-23 media: sti: delta: use unaligned accessors for MJPEG SOF fields
+6c1ed433d95b4183d98dcae29120fc05a0b4de28 2026-11-23 dlm: fix send buffer backpressure handling
+17caabe3ccad523b054c363b9c2dacf03b2ee207 2026-11-23 splice: fsnotify_access(in), fsnotify_modify(out) on success in tee
+a612054a8c801355d111cc67f6cc639cf9ce7b26 2026-11-23 splice: fsnotify_access(fd)/fsnotify_modify(fd) in vmsplice
+339f3a03547ac65efe828168c7b94f25bf030ef1 2026-11-23 ip6mr: fix UAF issue in ip6mr_sk_done() when addrconf_init_net() failed
+4f21954721cf0f10726b0d37797e1cc7f4dd6df8 2026-11-23 assoc_array: Avoid open coded arithmetic in allocator arguments
+06b33bfc0be74737482ee78dc7b2fcc153e6b567 2026-11-23 assoc_array: don't lose objects when a shortcut is split on a word boundary
+da0c5e0ea36153488ebc87c1b5af6696601e665b 2026-11-23 assoc_array: don't lose objects when a root shortcut is split at level 4
+0732e72244a1e6c3e241aff6232ce1733b9124a7 2026-11-23 assoc_array: move in-place insertion into a function of its own
+96045034912f70c19244565372eb21e2e8f5d732 2026-11-23 assoc_array: fill the segment cache in one place
+7cd6015e727741ef58cce1385e0df03b2b467bf5 2026-11-23 assoc_array: move node splitting into a function of its own
+cdc19029067cecc8d0013c0af7af64bf5e248b8b 2026-11-23 assoc_array: move shortcut creation into a function of its own
+462c628a5d15a884d3d8d5fb43e22c020fd1f09e 2026-11-23 assoc_array: choose between splitting a node and a shortcut without gotos
+61fce0632e56f9e80140453a42c8d876efd0aee7 2026-11-23 assoc_array: don't chain a new shortcut onto an existing one
+f1c3efeb27f2663f1bcd6f794e22aca96c61f018 2026-11-23 assoc_array: keep gc's cleanup out of the live tree on allocation failure
+720b14bb971d0216c135f43d146b8bc3c231e296 2026-11-23 net/packet: check TX_RING fragments before memory accounting
+2809b85d6e3c719c1328c4d8c9687bcbdb66ae81 2026-11-23 KVM: nSVM: Check validity of vmcs01 save area copied from SMRAM on RSM
+68515ac2255aa58428b1ae703fd5a20a25fafcf0 2026-11-23 inet: frags: limit the truesize of a reassembly queue
+94698ee77d4306d06edb34a1f3a24428e9153489 2026-11-23 9p/xen: drain response work after unbinding IRQ
+27e31a508e4f21f2e1bbb54f8994b235fd3ee2ea 2026-11-23 mm/ksm: fix use of a freed anon_vma at swap-in
+3c226cbf62b7bf2a36e6da4faa8cb6fbe5f8187a 2026-11-23 ksmbd: enforce the read-only share flag when creating a stream
+5c009eb82016cf1bd0994de4cede312ba947aea1 2026-11-23 fbcon: Rebuild rotated font buffer on font change
+d70a57571d9b248c36830329c36a17a87e130485 2026-11-23 btrfs: prevent deleting the wrong subvolume by ID
+33426ba2c5c7d70161354f7497000f76d2025259 2026-11-23 ALSA: compress: fix buffer leak on failed SET_PARAMS
+4bdac438208ce871127cedf82ad75cb8dc0977b0 2026-11-23 io_uring/timeout: count cancelled timeouts in cq_timeouts
+e858f5958d85f3362a7cf9cdafc85a08f1c287d6 2026-11-23 /proc/sys: use d_splice_alias() calling conventions to simplify failure exits
+3eafbe70e7caed37a38d19e5a878c6ef2d7c22d1 2026-11-23 proc: add proc_splice_unmountable()
+e687aa314a8c70e22b14754a8d649c508a251cd2 2026-11-23 procfs: kill ->proc_dops
+df81d26a57881ecfdb4b5cf008771c1faa404ca7 2026-11-24 Merge e687aa314a8c ("procfs: kill ->proc_dops") into android13-5.15-lts
+06c75f1ce1f0a701988d33aac3834ce2a122f17d 2026-11-23 new helper: d_splice_alias_ops()
+6e2cad093a075518d56f7ad1c95c966439cdefdd 2026-11-24 Merge 06c75f1ce1f0 ("new helper: d_splice_alias_ops()") into android13-5.15-lts
+adafb579b92634ae6eb5c583e7d55e4f634ca124 2026-11-23 switch procfs from d_set_d_op() to d_splice_alias_ops()
+141294337bea78c9adacc0555273e6aca2f8eb74 2026-11-23 proc: don't let an entry below /proc/<pid>/net be a mountpoint
+69cf95f47a68b6920c9192a5ea3fe8c1db0a1070 2026-11-23 nilfs2: validate directory position after llseek in readdir
+f3dbaf5ed88caa8de3b0cd92f6a06899aad4e774 2026-11-24 Merge 69cf95f47a68 ("nilfs2: validate directory position after llseek in readdir") into android13-5.15-lts
+d0085cc95223dfa8d67046054cf30fcb10159545 2026-11-23 mm/userfaultfd: wake waiters when registration modes are removed
+b0d204125fa7db94248df78424f239c2b0baac7a 2026-11-24 Merge d0085cc95223 ("mm/userfaultfd: wake waiters when registration modes are removed") into android13-5.15-lts
+655f3ab3bd40582e5bc108f76424ba5522e47a43 2026-11-23 apparmor: remove fs entries created by a failed policy load
+9de0bd4816d1a609d6d7d982c9047f55466ddb86 2026-11-23 mm/madvise: add cond_resched() in THP branch of madvise_cold_or_pageout_pte_range()
+0e425e3037a16f7ed76567479229aefa2be51c64 2026-11-23 f2fs: fix to update superblock crc in sanity_check_area_boundary()
+66cdf9dd254bc1b8be9a78fccabe578927cc512c 2026-11-23 libceph: initialize CRUSH choose argument weights
+83122cc244b913e16e28ea3f04c8f5c4f7e0452c 2026-11-24 Merge 66cdf9dd254b ("libceph: initialize CRUSH choose argument weights") into android13-5.15-lts
+f9589ab7e895998c6e3b4a2b71acebdc3156c329 2026-11-23 ovl: inherit FMODE_NONOTIFY when opening directory realfiles
+d6dc3ce8bdf69ad82c60d458c06415e042cdd872 2026-11-24 Merge f9589ab7e895 ("ovl: inherit FMODE_NONOTIFY when opening directory realfiles") into android13-5.15-lts
+4c54fd8022208091095c5b6b44ba8d802728e538 2026-11-23 f2fs: fix to fetch ino via ino_of_node() under cache lock
+c1fff8cab7b0a3dc5249697dca0ed4834f3d588f 2026-11-23 xfs: don't skip free extents of the longest length in a whole-AG FITRIM
+f4fe8409f90a50bb4564aab423d2285cc3a0da20 2026-11-23 drm/amdgpu: finish GPU recovery callbacks before restarting schedulers
+3529a7341b03157bf34ddff3e5452cf174aebd5c 2026-11-23 mm/ksm: mark migration stores with WRITE_ONCE()
+d2ac2e21d34d0627ed4f3e56e7eb68c46444f516 2026-11-23 selftests:core: test coverage for dup_fd() failure handling in unshare_fd()
+069215b83e1285a976a4fbd4f590c286a920e86d 2026-11-23 selftests/core: fix unshare_test with large fs.nr_open
+5fd85cd9e41bca402fb701c66f0f9245324b9138 2026-11-23 scsi: ufs: core: Remove an always-false WARN_ONCE()
+ba2b478f5ba03856382d0635bc890a63a193741e 2026-11-23 apparmor: on failed load ensure profile files are removed before parent
+30355edfe074f72feafb4470a3937c8c460be589 2026-11-23 mptcp: pm: kernel: use RCU to free endpoint listeners
+ed1fae96882b607a176c4c0e67cf370ce37ea5a4 2026-11-23 ocfs2: constify struct ocfs2_lock_res_ops
+86dd70951750f393b38e11eae558e30ec83c2d06 2026-11-23 ocfs2: cache the mount context for dentry lock callbacks
+584ebe3d4a51a64f244d742a17ba8cb72e3d83c9 2026-11-23 ALSA: pcm: Optimize cpu_latency_qos_*() calls
+d53ca35ac1074e3c5b6c72b6dd30363507f5f09c 2026-11-23 ALSA: pcm: Prevent O_APPEND open on OSS streams
+742eac96278f57a2ae987ca84e340b598f179444 2026-11-23 tools: linux/types.h: Add 128-bit integer types for arm64 UAPI structures
+17519f7f5a33b6998026288f1a2988b8e4fb81f4 2026-11-23 hwmon: (sht15) Stop deferred work before releasing its resources
+4fbdca296d8b54d680784282bf007945454820fc 2026-11-23 backing-file: always end a queued write
+340acd76ab3186de66e036c65d4c059a91050eff 2026-11-23 mm/mremap: fix moving PUD leaves
+ad23b6b34031d931f3e704d5325fe029c662cb06 2026-11-23 mm/huge pud: use transparent huge pud helpers only with CONFIG_TRANSPARENT_HUGEPAGE
+387365bf13a36808663084569646091f117db8f9 2026-11-23 mm/mremap: recheck PUDs under the page table lock
+302a653fa9036c6d3f5206a591bb13c90faf1249 2026-11-24 Merge 387365bf13a3 ("mm/mremap: recheck PUDs under the page table lock") into android13-5.15-lts
+28dac2a7f6499ac4f0e5f3211009b18cb8ae4f0c 2026-11-23 mm: page_alloc: do not give all non-blocking requests reserve access
+6b51e270c89a520ce930d0534f8134f0c37237c6 2026-11-24 Merge 28dac2a7f649 ("mm: page_alloc: do not give all non-blocking requests reserve access") into android13-5.15-lts
+7672a1b890f9dba1da73e45ca1a285e5113d239f 2026-11-23 drm/amdgpu: cancel idle work in hw_init failure paths for vcn/uvd/vce/jpeg
+d7bf8cda8c761c1fb8ae667637eb18d80906ec19 2026-11-23 ovl: look up the index by the decoded origin
+83b25e93c8faa64535e4745f8dce8b875f1c78a2 2026-11-23 drm/msm/hdmi: Handle msm_hdmi_power_on() errors during .atomic_pre_enable()
+ffcc07d4a69dd7cf2f50e7b8418145ec7596ff53 2026-11-23 iommu/virtio: Reset device before deleting virtqueues on probe failure
+b7e3feb68ab1225d21198f1162f443f90cd16b5d 2026-11-23 drm/amdgpu: enable Navi 48-bit IH timestamp counter
+ddcd0b6164f1b6920764ec1d401583d563c49a80 2026-11-23 drm/amdgpu: clear RB_OVERFLOW bit when enabling interrupts for navi10_ih
+32de880a6d81ecd6a4c9cce3a96ae88aa60a6cdb 2026-11-23 drm/amdgpu: keep the CS user fence BO in GTT
+edf66403d6a590fbe32b7904ccbf401498165f1e 2026-11-23 ksmbd: do not read past the DACL in the access denied debug message
+64337616fb6edb04b799e921d1c10485af8a0c4d 2026-11-23 scsi: target: Fix demo-mode dynamic ACL dev-entry UAF vs LUN teardown
+36c278e03b9ed9022529860c8f5a046e7e97be77 2026-11-23 KVM: arm64: vgic-its: Don't map an LPI from more than one event
+0ed9402cb206eb5ed6e8529ab95352d8ee8b853b 2026-11-23 l2tp: snapshot sequencing state when building transmit headers
+e9fa4e8be87ad956284983343d2ef467249192ad 2026-11-23 aio: fix NULL deref when a fault races ring truncation
+664d37982d094623f5c3ac0373d3751401b10020 2026-11-23 mm/huge_memory: fix truncate racing with PMD zapping
+a88467d6d07fdc78cdc0ab7d67605dac65aab73c 2026-11-23 udf: fix preallocation discarding before an empty allocation extent
+37fd764424e5763e5b94ae7cd5e920fbf00afbd7 2026-11-23 fbdev: kyro: Use devm_ioremap() for mmio registers
+67ad1c2840620fc5d4d5658a4482f0cc64be4cc4 2026-11-23 fbdev: kyro: Use devm_ioremap_wc() for screen mem
+9ed6c13c988a16289b9be4a629c25038db43270b 2026-11-23 fbdev: kyro: Release WC setup on registration failure
+84d9c69f31a64a061fe2b949169b162e48c861a5 2026-11-23 hwmon: (coretemp) Fix 32-bit jiffies wraparound in show_temp()
+558fcbdd4fc660415bc2725b8361c8c75f24ee28 2026-11-23 hwmon: (tmp108) Fix initial conversion delay and wait until ready
+ce3e5a3441483c6c435c9ff1f94f174a28c6b27c 2026-11-23 drm/amdgpu: don't walk the CS chunks when allocating them failed
+c0e6e52c2bb47a39e6e359b71d572f04f457e360 2026-11-23 nvme: unregister when pr_register() is given a zero new key
+22cd64e894a4a4e601872d0d4086c22d024d1c74 2026-11-23 mm/vma: don't leak the charge for stack growth
+9b153aeca9b4cdc0d220db0871ea2f6d3b82ea81 2026-11-23 ocfs2/heartbeat: serialize concurrent writes to a region's dev attribute
+bee2476bedcc48714eaff25b23b8672f527868d1 2026-11-23 mm/mempolicy: apply bind policies against the scoped allocation zone
+8c214bdbd6f316f7e2362ed310a334e83653bb7f 2026-11-23 mm: make swapoff interruptible when unusing mms/shmem
+5ca21505f1ff5f7b798b5e6a9695b1fee7d67d94 2026-11-23 mm/memory: reject remote COW faults on PFN mappings
+206b0b968b0fa341956d1fd7977b939e066871a3 2026-11-23 mm/mremap: use pudp_huge_get_and_clear() when moving huge PUDs
+bd8ef3d70d92aeb11e9a60ad44c0b54509931f67 2026-11-24 Merge 206b0b968b0f ("mm/mremap: use pudp_huge_get_and_clear() when moving huge PUDs") into android13-5.15-lts
+c271bed2d6798a7a510d464e246c0ed3cb985d78 2026-11-23 mm/userfaultfd: compare exact registration modes before skipping
+ec33fe0c31254f3eb0f355c36a85b3d8dfa0a92f 2026-11-24 Merge c271bed2d679 ("mm/userfaultfd: compare exact registration modes before skipping") into android13-5.15-lts
+e4c6ebf03802ee9e6de2be36d231462d30d49fb0 2026-11-23 apparmor: fix query_data() output overlapping the lookup key
+e85e97a806b41006b303f86d41a54c88460fb72b 2026-11-23 hwmon: (aquacomputer_d5next) reject short status reports
+18a5462ff15b344e55bf724589b4de55e4ce91cb 2026-11-23 virtio_blk: use synchronous quiesce in virtblk_freeze_priv()
+7ebf1150db4ea8f7dff081d337a24f05318c0415 2026-11-23 mm/filemap: read mapping->a_ops->free_folio under i_lock
+2aecdb2c490384618057535d461a4fcd19f64b7c 2026-11-23 hwrng: virtio - prevent use-after-free after a failed restore
+f24a9d5e259e4cd1fad2eb75746aeaacedd923d7 2026-11-24 Merge 2aecdb2c4903 ("hwrng: virtio - prevent use-after-free after a failed restore") into android13-5.15-lts
+ba808003b93676600006ee0a0f75103a17b822fe 2026-11-23 mm/rmap: handle device-exclusive entries in folio_referenced_one()
+f545e2054322caf8707ac7c8f92e33b195ba5b68 2026-11-24 Merge ba808003b936 ("mm/rmap: handle device-exclusive entries in folio_referenced_one()") into android13-5.15-lts
+46f80dee9a4bcf800aa2e9f5c2aa3c735741aff7 2026-11-23 fork: take mmap_lock before copying mm_struct
+46b815acc26ac47aa0f241777031f2e573f8180a 2026-11-23 hwmon: (coretemp) Check for NULL platform device in hotplug callbacks
+07b24d0b23ece9fc7035c6e433c384a01bf9bdd7 2026-11-23 drm/amdgpu: Only enable HDMI audio if display supports it
+e4e0b5bea905c443461e34e29467052423e3b021 2026-11-23 ocfs2: use the stored hash when checking xattr bucket collision
+05e165caa9f865014f265d87617deb1300deb34c 2026-11-23 ocfs2: do not read the entry array of an empty xattr bucket
+2d872e0365347ea43e20f0a2f2ce40492aaec752 2026-11-23 ocfs2: read the xattr entry hash before defragmenting the bucket
+8ca066b7633b918be5de4e440cd0e55e4219a6ca 2026-11-23 drm/amd/display: Avoid closing unowned DDC pins
+7d7225cd1d51314a07a443c3870193a5ca114c7c 2026-11-23 ALSA: hda/realtek: Fix internal speakers on Acer Aspire AL16-31P
+8f282b6f383b79a8ed363fbf904485e5eafaca92 2026-11-23 vduse: fix VA/PA confusion in the coherent page fault path
+073fcf9fa1fb8b51819b813a16e6265f795c8d4f 2026-11-24 Merge 8f282b6f383b ("vduse: fix VA/PA confusion in the coherent page fault path") into android13-5.15-lts
+35268471f4a4f3b09374a0d97aaa423dfb6aae81 2026-11-23 mm/filemap: finish fault cleanup before dropping the fault lock
+1d4f3a635eaf6dd6b37813e4e2b6abaefea2d505 2026-11-24 Merge 35268471f4a4 ("mm/filemap: finish fault cleanup before dropping the fault lock") into android13-5.15-lts
+a31dee121f5ba1c3f521f7a929e0ad4a0d9a431d 2026-11-23 ipv6: raw: fix use-after-free in rawv6_send_hdrinc()
+1b6acc6d060a52d610b95a15e3b10ef92fa94ec8 2026-11-23 mm/shmem: make shmem_file() check the file's inode
+5cd79a60cce6bd1f85da0046fb9b7b836a4acc3e 2026-11-23 nvmet: reject keep-alive timeouts that would overflow
+c7ad798a8ca0231696ea1ce40a7ccdb9afac66d9 2026-11-23 KVM: x86/mmu: Cap number of parent PTEs per SP at 1000 (the arbitrary rmap limit)
+1bad6c27bd5ba2438ddb1656b625c0393a977641 2026-11-23 mm: document mmu_notifier_invalidate_range_start_nonblock()
+466869473707e14c8404a0e19dcf956b44173bea 2026-11-23 mm/mmu_notifier: finish non-blocking interval invalidation on error
+d527c86e5101c0dcf85524b6d1c96b96bf139108 2026-11-23 blk-iocost: Simplify ioc_rqos_done()
+a78701bd4a2e8e563357510e4275846be8a82af1 2026-11-23 blk-iocost: account flush sequence latency only once
+b5414c2a33043a0f28645375e0113594785944c4 2026-11-23 xfrm: Drop unused argument
+e89a27224b3018177a4410042a1a9d77aafc70d1 2026-11-23 xfrm: retry inexact policy lookup after node reinsertion
+972cbdc22c8e553b6e104193ae3894695bada842 2026-11-23 drm/vc4: hdmi: enable scrambling before the TMDS clock starts
+8c82eb8476e458b4e9889197843d4bd31f86b738 2026-11-23 mm/filemap: don't lose a folio lock wakeup to a signal
+82724abee43e41a42c6aa34acfc35ca532c06809 2026-11-23 xfs: mark the inode preallocated for pNFS write layouts past EOF
+7c69fa22f36f44eb4dc367b915bb6b06e1f60c42 2026-11-23 xfs: cap the block count of xfs_iomap_write_direct() at one extent
+3034725b07e518f9c5554e97b5fd69bf28944d31 2026-11-23 selinux: prevent KMSAN warning in selinux_inet_conn_request()
+858499b4242ecfc637937b4fe315c8ee1182ffe9 2026-11-24 Merge 3034725b07e5 ("selinux: prevent KMSAN warning in selinux_inet_conn_request()") into android13-5.15-lts
+3b35ae5f771b93c2b1a49fa72f70f6a522b685d1 2026-11-23 ovl: inherit FMODE_NONOTIFY when reading directory layers
+a64ce7b68869c320acc6a265ec2d6b9bc64b5755 2026-11-24 Merge 3b35ae5f771b ("ovl: inherit FMODE_NONOTIFY when reading directory layers") into android13-5.15-lts
+2aea3d551ef6b7f1354aab0ccba5d6a189e87e10 2026-11-23 comedi: addi_apci_3xxx: fix subdevice count underallocation
+de4c9b2daac9e0e9bcf2f63b4c2c61f59c63a3e7 2026-11-23 SUNRPC: Copy the deferred RPC Call from the head buffer
+b6bce9aebecb20f317d49225c65bc85973c43141 2026-11-23 comedi: dt2811: fix shift-out-of-bounds in IRQ check
+1608e4c2dc7eb84feab9f9e42d58152a4436c5a2 2026-11-23 drm/amdgpu: parse CS IBs at the BO offset their VA mapping starts at
+bfbe04b1593fe7d385601ba1132dc2d65579a8a9 2026-11-23 ocfs2: validate move extents against a stable EOF
+5cc8252d2ac3869cfe3162b0e5d0e353bda22f77 2026-11-23 xfs: add a flag to convert unwritten extents without allocating blocks
+28c14f0297aa03259460825de8712942f25d1e8f 2026-11-23 udf: don't use eloc after the end of the unallocated space table
+4ab141ccb2bff8583554aa7942017d3171e40b22 2026-11-23 drm/amdgpu: publish IH enabled before PSP programs IH_RB_CNTL
+97be39acdbd7f33fdd8d8ca900d16fbd05482683 2026-11-23 KVM: x86: Unconditionally reset MMU context when emulating INIT
+50f49f9a8b2319153547ffdbb6e6dd847000e6d5 2026-11-24 Merge 97be39acdbd7 ("KVM: x86: Unconditionally reset MMU context when emulating INIT") into android13-5.15-lts
+9972c5817945b8d0fbb85b7ba8c39dbb506c8c2c 2026-11-23 sign-file,extract-cert: move common SSL helper functions to a header
+d7c4c8917bd95537822cab5e4497775a91476976 2026-11-24 Merge 9972c5817945 ("sign-file,extract-cert: move common SSL helper functions to a header") into android13-5.15-lts
+ddd97732e815349bbd7f1d81d26cb67de8cfaed8 2026-11-23 sign-file,extract-cert: avoid using deprecated ERR_get_error_line()
+e36cc0e8a331022b10026dcb2dd875ac6e67b6be 2026-11-24 Merge ddd97732e815 ("sign-file,extract-cert: avoid using deprecated ERR_get_error_line()") into android13-5.15-lts
+fcc6965259b6bb8a9e8719d7facee373c5557ba3 2026-11-23 sign-file,extract-cert: use pkcs11 provider for OPENSSL MAJOR >= 3
+1207cdc72187e7f745a25ad6c0886b496d636b0f 2026-11-24 Merge fcc6965259b6 ("sign-file,extract-cert: use pkcs11 provider for OPENSSL MAJOR >= 3") into android13-5.15-lts
+d127f3f82b64b5140697044790e887dd2e98b5ec 2026-11-23 ACPI: extlog: Validate elog record length before walking sections
+4d3d97ccc6d064fa1363b2e39aa922bd211d28ef 2026-11-23 efi/cper: Read only validated fields in cper_mem_err_pack()
+8e2d53333be7df26bc336858208b32401d0d2f4a 2026-11-23 spi: mtk-nor: fix runtime PM usage count leak in probe error path
+c82c082fc3023c072a4aea41ad0a1bfe70b7c019 2026-11-23 gpio: crystalcove: add missing MODULE_ALIAS()
+c2f9766f89f81fb5a7f47d53c237cbab334679bb 2026-11-23 drivers/base/node: fix UAF on device_register() failure
+124e3b5b888921347d6469e348b7d8e8d62cbdf5 2026-11-23 irqchip/gic-v3-its: Don't WARN on LPI free allocation failure
+1952f9f89d4b29404445d0763ec6e96c034d177d 2026-11-23 pwm: mtk-disp: Fix period readback
+ea1724c7c111a02794440873b203310e37ab1d9b 2026-11-23 ASoC: mediatek: mt6797: fix wrong unwind order and error code in enable_clock
+be3a25f27e952be80523b1122dc50205bd13f161 2026-11-23 pwm: lp3943: Drop usage of pwm_[gs]et_chip_data()
+712a7db67b89079296d33170863aec5e63f9a898 2026-11-23 pwm: lp3943: fix NULL pointer dereference for an unconfigured channel
+f1f55381a0e6c1d0671c2226a370889e6147690a 2026-11-23 mtd: spinand: Fix spinand_manufacturer_ops kernel-doc
+578f68feae0db93db277cbde388ecb0cf004120d 2026-11-23 dmaengine: sun6i: Do not use virt_to_phys
+8f7cc77013a4081fa23f1f28cbfa5499d1f412c9 2026-11-23 dmaengine: sun6i-dma: Fix use-after-free in error handling paths
+3e662bb7cdf13cb7ed4dbec8cbed1cdaacfc6f98 2026-11-23 dmaengine: mediatek: hsdma: fix runtime PM leak on init failure
+75d87dc3809a46a04c7a204c9fc6607896c6a03f 2026-11-23 dmaengine: img-mdc: Fix runtime PM usage counter leak
+ed38ea9dc3b98fce48a261c1c6717698038fe4c4 2026-11-23 dmaengine: zynqmp_dma: simplify with dev_err_probe
+95d1501d7b8c2fe3e2b73ae70b6aa6123cb3119d 2026-11-23 dmaengine: zynqmp_dma: Add support for AMD Versal Gen 2 DMA IP
+2f9daab7a562c7529c1365a3387f32b65fe5a97c 2026-11-23 dmaengine: zynqmp_dma: Fix chan probe/remove error handling
+74153f58c3b52e5dc864ece1fad22de98b420867 2026-11-23 dmaengine: dw-axi-dmac: support DMAX_NUM_CHANNELS > 8
+76ea053dbbaabf472fbaaae5e2f905dff79919ce 2026-11-23 dmaengine: dw-axi-dmac: Add support for StarFive JH7110 DMA
+eacfba1466882715128845dcf8c5d287f3f002fb 2026-11-23 dmaengine: dw-axi-dmac: convert clock handling to clk_bulk API
+73f95c68ff7ff0944e4e5154deed92d63fd47e4d 2026-11-23 dmaengine: xilinx_dma: Fix MCDMA descriptor fields based on DMA direction
+ff94eb5b3f6b66896b910da4dcd90d943e9444f2 2026-11-23 dmaengine: xilinx_dma: Freeup active list based on descriptor completion bit
+2a17053016c7441a741bb6f05049134bdd9f7090 2026-11-23 dmaengine: xilinx_dma: Move descriptors to done list based on completion bit
+d8f30b41723872f25da3b2cd880579310c9cb70b 2026-11-23 dmaengine: zynqmp_dma: drop redundant label
+52302650c1de99a8afe3d80480f09f73c18196a7 2026-11-23 ACPI: button: Add lid_init_state quirk for Razer Blade Stealth 13 (Early 2020) RZ09-0310
+d78fc95ef074a31af0f1342535b55496e0973f96 2026-11-23 ACPI: utils: Adjust message printing macros for ACPI objects
+2ee9262b60d18bfaf93bc2e927f797178f8252e5 2026-11-23 wifi: ath11k: modify null check logic in ath11k_ce_rx_post_pipe()
+90b129dac22e4338b057ccaff238d83995c9d3b4 2026-11-23 wifi: ath11k: fix locking problem in ath11k_dp_rx_tid_del_func()
+8b6460d1ece08fcf78b476ffa5f8bb4c0ca57c14 2026-11-23 power: supply: mp2629: Use the full batt_impedance_compensation name in the ABI document
+aec0dc6b671ad0c68a4380e03c116fac4bdf9fee 2026-11-23 PM: wakeup: Unify device_init_wakeup() for PM_SLEEP and !PM_SLEEP
+23a2d3e5a05266fb15aa9f48d6473dc358ef7d3a 2026-11-23 PM: sleep: wakeirq: drop unused enable helpers
+3f0310a98334dcbb618b11a36539f60177096fd1 2026-11-23 PM: wakeup: implement devm_device_init_wakeup() helper
+6787cfae911c295504e0e6aab86924d28ecdc341 2026-11-23 PM: sleep: wakeirq: Introduce device-managed variant of dev_pm_set_wake_irq()
+9158398498f76943318d5fed1e2f2a5e910e699d 2026-11-23 power: supply: bq24190_charger: use the wake irq API
+db72c3cd5092b8ba0522f0ff84fc64428851752c 2026-11-23 power: supply: bq2515x: Propagate charge-enable read errors
+12d721cd9cb0e41fb74b4b41dad5cb0dc8cc2e93 2026-11-23 scsi: mpi3mr: Add debug APIs based on logging_level bits
+3cc3f96477e658e29222fb58b0b6de6e2f88664d 2026-11-23 scsi: mpi3mr: Update MPI3 headers - part2
+c13341b422d18e7154b5c8c431d1e9f5261d33b8 2026-11-23 scsi: mpi3mr: Display IOC firmware package version
+c7e8c93acde89d650b0f0802deebd6f48dd2f4ab 2026-11-23 scsi: mpi3mr: Code refactor of IOC init - part1
+d170996e2cf37e6b3c690d98aaaf4bedbc0875df 2026-11-23 scsi: mpi3mr: Code refactor of IOC init - part2
+cf480e320e7ac436b4144bfb32a0d8e49406b34b 2026-11-23 scsi: mpi3mr: Handle offline FW activation in graceful manner
+f2f155329566f7fa04e11798f945c8e8cce92038 2026-11-23 scsi: mpi3mr: Add IOC reinit function
+d6c618ccf1c875bb79e1a471a59c8e4332f80d81 2026-11-23 scsi: mpi3mr: Gracefully handle online FW update operation
+3fb5d29e703b3ece24253ddff34a627bb027faad 2026-11-23 scsi: mpi3mr: Fix out-of-bounds reply frame access
+befb5b5345ff486f5bf76f8b16bec48c18571072 2026-11-23 scsi: mpi3mr: Fix out-of-bounds sense buffer access
+40edab8fbf28252abb84f655a185ceda7777dfe9 2026-11-23 scsi: mpi3mr: Fix out-of-bounds read in SAS topology change events
+eb42885b390721b139085b5bbe579806530e82bd 2026-11-23 scsi: mpi3mr: Fix out-of-bounds read in PCIe topology change events
+776f05fca39bb355105d52f2a30f337c57fc82c3 2026-11-23 scsi: mpi3mr: Fix use-after-free of the firmware event workqueue
+31e5aed1f968358008c13b737b72c36295d71a46 2026-11-23 iio: imu: adis16400: Check return value of spi_setup()
+2971191928f90617d0eb31e424577c1bd2bae8b7 2026-11-23 efi/libstub: Fix efi_set_event_at() parameter documentation
+b534424e3aa9589d9f7be4c2506638124e2b6a9a 2026-11-23 PCI: xgene: Use managed clock for PCIe controller
+cb45d67841f5b092bf538eb9d3e17ea5cf4c6cfe 2026-11-23 RDMA/hns: Fix GID capacity loss in 64K system
+4952be98cfc2ed3d2260132e0d3abb611443317e 2026-11-23 usb: image: microtek: stop SG processing after transfer errors
+998e1cf4d0f0dff6a9732d622c9b4f75ba155e6f 2026-11-23 USB: usbmon: fix null-ptr-deref in mon_bus_remove() when mon_bus_init() fails
+c6c55dab048d1dd7c2e381263cde22cfb33c8f9e 2026-11-23 USB: pci-quirks: Release EHCI device reference
+bd43ca90cc936e894eaaa25cd60d88e83e7eb08a 2026-11-23 usb-storage: alauda: do not do DMA from the stack
+c585734f503e4598b4431fe8839299ceb2161abf 2026-11-23 usb-storage: alauda: check the return value of alauda_read_map()
+660e03c03073508938aad2fe45836d1eb50f556f 2026-11-23 usb-storage: alauda: fix out-of-bounds zone index
+97845b34a8e27b325d194b9c5f063fafa8b5b87a 2026-11-23 usb: musb: da8xx: depopulate OF children on remove
+2ce0fc23f6e406683aa69b790ee4a7d75cedcf99 2026-11-23 usb: musb: da8xx: depopulate OF children on probe failure
+7ef9fc8c82d5db00b2097326bd157ceb7e0e95d8 2026-11-23 dmaengine: sprd: use clk_bulk API to fix clock imbalance
+6d13e5ff9085b6604a91dbb4fa5219d68b2c477e 2026-11-23 usb: gadget: composite: avoid warning on aborted delayed status
+4fc2a00fea6fec51c8a0e330d5b5f75d7a29705f 2026-11-23 usb: gadget: f_mass_storage: ignore class requests while inactive
+97da371e128d97d227f78162b8c1273ea5e4d8c5 2026-11-23 dmaengine: fsl_raid: zero CF descriptor pool allocations
+ab4e4058c776c2add672073918733d684f0dcc5f 2026-11-23 dmaengine: dw-axi-dmac: Fix AXI burst length encoding
+464b0b33cb4d721e48bc248a57f9be1bf3abd435 2026-11-24 Merge ab4e4058c776 ("dmaengine: dw-axi-dmac: Fix AXI burst length encoding") into android13-5.15-lts
+68e1ccdbc837b12c5d0ad883b546bcb1e7cc1d08 2026-11-23 Kbuild: use -Wdeclaration-after-statement
+37b5b866f30dcd71c1b9c28ccdc06e38a882a85b 2026-11-24 Merge 68e1ccdbc837 ("Kbuild: use -Wdeclaration-after-statement") into android13-5.15-lts
+f9c667d654657c75d5f3a322877d411772bd284c 2026-11-23 misc: enclosure: fix UAF on device_register() failure
+fc3a71ce6ce17772eba8e6748ef65786dea3702a 2026-11-23 pinctrl: mediatek: mt7629: fix the 2.4 GHz Wi-Fi pin mode array
+0598c80ed7dd00f90223af3b8a25247d27fb6a38 2026-11-23 drm/tegra: Fix syncobj_in wait return value check
+7fa170cebf2075084bde0092525038acedfac290 2026-11-23 drm/tegra: Don't pass an ERR_PTR to drm_syncobj_replace_fence()
+1bb21dd9ab0e95a8b2c22178822089ae0f1b6ef1 2026-11-23 drm/tegra: Drop reference on postfence
+9713540fd6aab75eca911ae33e59a67d9b9df245 2026-11-23 nvdimm/pmem: Release gendisk on probe failure
+678b561cb91a42c9e6a9d0bb356db59f56448510 2026-11-23 crypto: atmel - handle authenc requests without plaintext
+41bb7441b6f95bf156101411c0c949e9ae458cfc 2026-11-23 crypto: tcrypt - add asynchronous speed test for SM3
+dba7a7ceaf18928979b2396e2a5c66cd7555761f 2026-11-23 crypto: tcrypt - remove all multibuffer ahash tests
+dbdb14fcedd8332db1c52635378b6ecb1e75efa1 2026-11-23 crypto: tcrypt - Use pr_info/pr_err
+652f0c69f8ff1d25648eaf3bd2243f77fded1e9f 2026-11-23 crypto: tcrypt - Drop leading newlines from prints
+e37d315b524f5e30bb54f11b7c6e6b20945b0247 2026-11-23 crypto: tcrypt - Avoid reading req->base after submission
+bcb8c932ca44254d933c97647583caa05f245245 2026-11-23 hwrng: intel - return -ENOMEM when kmalloc_obj() fails
+32da96ed6e750e5cafca2644a5e0d17db1cdd209 2026-11-23 rtc: ftrtc010: fix integer overflow in time calculation
+5790bde36409ebdf6aedbd7a465b7b3f13426aca 2026-11-23 hwrng: intel - return -ENOMEM when ioremap() fails
+b887b75b283a6937987cbf9eda0a2aedd0fd02c4 2026-11-23 clocksource/drivers/dbx500-prcmu: Check timer register mapping
+79ebdf159920063c7156d4b1daa5a237e7773854 2026-11-23 isofs: return long Joliet names whole
+f53a6f6437fec62e569a7777b85a0adfe0b5efb3 2026-11-23 arm64: dts: amlogic: meson-sm1-odroid-hc4: mux the SPI NOR HOLD# and WP# pins
+719a35a878b0fc0a6889649744010392b417ed71 2026-11-23 arm64: dts: amlogic: meson-sm1-odroid-hc4: run the SPI NOR at 40 MHz
+ff65891a2b4c1baab8202eff677fee0c793bae8a 2026-11-23 soc/tegra: flowctrl: Release OF node reference on error
+e8af77342cc9f3d9a664ca4266acb85fcdb05d69 2026-11-23 drm/msm/dp: don't report link training success after a reinit
+18dbf9d77f201ad05659cc941c42c83299445dcf 2026-11-23 scsi: scsi_debug: Refuse a negative physblk_exp
+1e67e0e82e1453408f51fbd71f3c2b82864ad59d 2026-11-23 scsi: st: Restore changed drive settings after reset also for MTLOAD and MTRETEN
+dba5476ad1312004e5902d5224532977b2797f6e 2026-11-23 scsi: st: Record the tape position after a successful MTLOAD
+adfa3e105211e0099e1161afe487a1ca0622cdd1 2026-11-23 md: take reconfig_mutex when enabling PPL on an inactive array
+445240fc4bfbf5092733caad5b52e636c5851905 2026-11-23 md/raid5: drain released_stripes before destroying the cache
+cd39fe711159e07378c9fba1e48566bbebdf5997 2026-11-23 dt-bindings: media: sun4i-a10-video-engine: Fix IOMMU count for H6
+c9ae3e4c8d5b44ad60b98eee2f8f8ae256c97342 2026-11-23 dt-bindings: power: supply: ab8500: Add AB8505 charger
+262835275cc74f2df4fb0e6de482b042a30b6a5d 2026-11-23 .gitignore: drop Module.markers
+42d93dee1da4f99ce94e914f7fe51da9f8ce398a 2026-11-23 power: supply: ab8500_btemp: Fix event temperature reporting
+7ef0b26fa220207717f01fcf6f29d112e5f2a922 2026-11-23 power: supply: ab8500_charger: Respect AB8505 register layout
+07374770937ec8bed2c2c180e555c1c83d7c5aee 2026-11-23 power: supply: ab8500_charger: Handle detection errors
+477a91146342fe67533f00ffaad2a1afad38e136 2026-11-23 power: supply: ab8500_charger: Skip absent AB8505 main charger
+30585ff55573da0c9f4844d6f3fa248e60fb4a32 2026-11-23 power: supply: ab8500_charger: Recover inactive AB8505 charger
+0fd6fa3068de3730ab6ac219c897ecb8c2d262fa 2026-11-23 power: supply: ab8500_fg: Avoid reserved AB8505 CCConf bit
+1287f2283453c87f7ef9ee8412e1e605207a3d8e 2026-11-23 ASoC: rt5682-sdw: always cancel jack work on remove
+01cf2c92569a5e6a93feccb4baff779312e1185b 2026-11-23 ASoC: rt711-sdw: always cancel jack work on remove
+08f24f8dc3160f6e2a9ca42ddb582e1f56028c17 2026-11-23 ASoC: rt711-sdca: always cancel jack work on remove
+70f8125c47cc93e8b828ecf9f5af366e6b64fda9 2026-11-23 arm64: dts: rockchip: Rename rk3328 HDMI audio card
+28fa607609debb6011d706d1febe3380d423f52d 2026-11-23 ARM: dts: AB8505: Enable charging options
+38dea88cc69fb240371181421eac0ea453bb31b0 2026-11-23 ARM: dts: ux500: Use AB8505 charger compatible
+4671be909103e4c09b5049781f0d8320d84e55b6 2026-11-23 arm64: dts: rockchip: fix analog headphone output on rk3399-firefly
+5c086df264f878faede67b54717163476b0d1b90 2026-11-23 arm64: dts: rockchip: disable unused i2s0 on rk3399-firefly
+87b7e19aa8f10e702459f9d2d87888b4c9f99ddc 2026-11-23 ASoC: mt6359-accdet: manage private workqueues with devres
+0c02b8dd6b2488fa597551d89ccb8170e3e76893 2026-11-23 cpufreq: sparc-us2e: fix frequency table index copy-paste error
+d7c86cfd19588acf5e54de7844482ca3996ca995 2026-11-23 cpufreq: sti: avoid NULL dereference in dev_err()
+69fc314d6abe0ccec84f194c251f8074750bc8b6 2026-11-23 wifi: cfg80211: allow zero HE OBSS PD offsets
+d3376b0734720a40070cc6a94d666ccb56c057fc 2026-11-23 wifi: b43: don't pass unterminated string to sscanf()
+9c26bedd970cf3d294800ae6424b1c7939af5bef 2026-11-23 wifi: b43legacy: debugfs: NUL terminate string in debugfs
+2e7dd4aa94db6043e309acbd4587dbe2ee11d21c 2026-11-23 wifi: carl9170: NUL terminate string in debugfs
+ccb9c820f4207f5a4f90a4d04ef5e611df140feb 2026-11-23 dmaengine: ioat: disable relaxed ordering before registering the device
+a0cdbfbadb190f44d38a5b24b2c6a63e625cda7a 2026-11-23 dmaengine: plx_dma: fix NULL pointer deref in plx_dma_isr()
+23f2d1abde4d905edfaecc85fa03a117d5c74719 2026-11-23 NFS: filelayout: calculate dense stripe width in 64 bits
+3e6a7f261fe836138bf0545578e88af5ad0ec489 2026-11-23 floppy: flush pending work before releasing resources on init failure
+2fa35434a093d4c17768da07d90d3f8421ced7ba 2026-11-23 floppy: avoid NULL deref in reset_interrupt when cont is cleared
+8b9101d2c5d905510b6b69a5aed573e9335aeda5 2026-11-23 arm64: dts: allwinner: sun50i-h6: Add missing SRAM region for video engine
+f491acf934b0573173bd047128963e6dcc8d20bb 2026-11-23 arm64: dts: allwinner: sun50i-h6: Add missing IOMMU for video engine
+a7c2426ffe42e8f9577d7476d4b4abe5f0853757 2026-11-23 sh: uaccess: Require offsettable operands for 64-bit user access
+45f08739f78e05cd134a223e475bc9c20847a628 2026-11-23 sh: defconfig: Enable the current M66592 UDC symbol
+e90169b1d5e0f54c7df4f4c7b178b85ad83c5e3d 2026-11-23 spi: spi-sun4i: sun4i_spi_transfer_one(): fix transfers for SUN4I_FIFO_DEPTH
+96326d878143ef877dc972275df14ef80adfe8a0 2026-11-23 spi: spi-sun4i: sun4i_spi_fill_fifo(): always apply A10 FIFO fill level workaround
+6f7a95bd8c5a702737740feb8f1b50d1c4ea1062 2026-11-23 nilfs2: fix link count underflow when removing corrupted directory
+85d1dcd71a04438c02c8d153d35647ae00d12de7 2026-11-23 checkpatch: skip CamelCase cache for --no-tree without root
+fac6efd385b6ef1837db55bb245a29aaa805e2be 2026-11-23 ocfs2: fix deadlock in inline-data truncate transactions
+5efbfa1032e65133d1fdc5071dbf7986ac2ca6de 2026-11-23 selftests/epoll: fix race condition in multi-waiter wakeup tests
+efbedfc1800f779d92c852bb3c459267fcda4765 2026-11-23 init/main: fix off-by-one in argv_init cleanup
+f653980fc3625026e0372c33e3a446508a64d641 2026-11-23 init/main: fix false-positive kernel panic on environment variable overwrite
+e4f3d9d11e5492a610192199644de4874b816dbd 2026-11-23 ocfs2: reject inconsistent xattr bucket during defrag
+f90f32b25dbffcc2b50824b9dfcec33dc90e3119 2026-11-24 Merge e4f3d9d11e54 ("ocfs2: reject inconsistent xattr bucket during defrag") into android13-5.15-lts
+bc3df6ba769fcf63ead215720cd0228f630a6e10 2026-11-23 PCI/AER: Add optional logging callback for correctable error
+e87fb4201422eee8c6c5855063cc1ee140ed7fc8 2026-11-24 Merge bc3df6ba769f ("PCI/AER: Add optional logging callback for correctable error") into android13-5.15-lts
+b44aa6d1ecf3cc6394789b3df1e5c696714520cd 2026-11-23 mm/hmm/test: reject overflowing page counts
+3ec040ce6579914c655cc697b4c96dc3d3f0d9fc 2026-11-23 platform/x86: intel_telemetry: initialize default trace verbosity
+e1fd1cb406657e7b85e98f5954b279b2b07729da 2026-11-23 platform/olpc: Reserve space for a string terminator
+0f0071dc1255b5332a67bc96ff01f43d787037ae 2026-11-23 fbdev: gxt4500: Release WC setup on probe failure
+31fe24f97c1046ac0219b625eb5008ef31923e7b 2026-11-23 ALSA: rawmidi: Drain input work before freeing the runtime
+03a19362316c1ec1f99f7a2a15337ea9638ac236 2026-11-23 calipso: hash the cache key, not the option start, in calipso_cache_add()
+8d9c764ecb3ef575a0deb58bc68974f83ee2aefd 2026-11-23 clocksource/drivers/timer-mediatek: Fix random crash at boot
+2eade141d282377a900f6a006656846cf27825a5 2026-11-23 RDMA/siw: Enforce IB_ACCESS_REMOTE_READ for read responses
+75c64317f649bdbcfabc52dc75e168c152bc13b4 2026-11-23 wifi: mac80211: fix encryption tailroom
+711920513692614bb5a4b5ff11ddc1c2e27816d2 2026-11-23 tcp_bic: fix divide by zero on max_increment == 0
+b5a4a185f49adfb631c182bc5f66543fbd0dd929 2026-11-23 tcp_hybla: fix divide by zero on rtt0 == 0
+3c4941c1fdadf4e366a94e6d7892ee39e1f3b235 2026-11-23 serial: max310x: don't clobber the TX break bit in set_termios
+2c640d15a6bf2948afaf2cf6d6afc2c924c74d21 2026-11-23 net: alacritech: fix dma_free_coherent() in error path
+66bed8b759b8750603a9de56a2c312742189a186 2026-11-23 comedi: comedi_parport: validate the IRQ supplied by userspace
+41ddda793f72d24bad4fa523405dfd57f84afbb2 2026-11-23 comedi: ni_atmio16d: validate the IRQ supplied by userspace
+b5515a05595915d06a13238fcf6336402e690fbb 2026-11-23 comedi: dt2814: validate the IRQ supplied by userspace
+450591540e1172fdbe6c22e5ee531c378864e8a1 2026-11-23 comedi: dmm32at: validate the IRQ supplied by userspace
+829bf55127052c599973112f90bbf27716fd74d9 2026-11-23 comedi: pcmmio: validate the IRQ supplied by userspace
+df654fe0296d16dadcfa47a1a27e0b030ce1a307 2026-11-23 comedi: pcmuio: validate the IRQs supplied by userspace
+178e078eee6f99a771683321607afc1e8452e724 2026-11-23 thermal/drivers/ti-soc-thermal: Cancel pending alert work on remove
+aebfcd814c1123b0f0faa2813a6e5b2563816c56 2026-11-23 char: scx200_gpio: check cdev_add() return value
+1fb7a0ed801c95844a6df51fd57dc746affbd562 2026-11-23 bus: arm-cci: Drop CPU node reference in cci_ace_init_ports()
+83982aa1377a23d4bbb71eb6c69c30614c92f706 2026-11-23 bus: arm-cci: Drop cci-control-port node reference in __cci_ace_get_port()
+0417d64c5648d05b547d60f652df948158193cf5 2026-11-23 clk: qcom: mmcc-msm8996: Fix FD AHB clock register offset
+efbdecb99562d167840b45298ed6099d1ad58e5b 2026-11-23 clk: qcom: mmcc-sdm660: Fix MDSS AHB clock HWCG register offset
+615ee66a5aa4cafda4f5105b1d839ed3affdc6a5 2026-11-23 clk: qcom: rcg2: Propagate force-enable status errors
+9e1fd3728778da94124c058eeadb0836c37cb5e3 2026-11-23 clk: qcom: rcg2: Clear force enable after rate failure
+f0ecd1f9c4702dcffc19bd5dba4140185a34f06a 2026-11-23 s390/uprobes: Fix off-by-one bug in emulated PER handling
+fbdb784adfd2064192c06a7f8b063131f190d87c 2026-11-23 nvme: tcp: split controller bringup handling
+60f8b82227a32e4d9346194648cb69a7d93d399e 2026-11-23 nvme-tcp: fix selinux denied when calling sock_sendmsg
+432fbd416589446b7938a9d6422e7e18d278d144 2026-11-23 nvme-tcp: store and use the caller's network namespace
+e813b4a80292ea70aebdcb0b1b4f30b68bc0b266 2026-11-23 nvmet-fc: don't drop the last assoc reference in nvmet_fc_delete_ctrl()
+ec0cd38354be48851970479653c28de0c0b9cf16 2026-11-23 ASoC: amd: raven: Fix acp3x_dma_close() being skipped on rollback
+e958bf404604aff891d34fe2bec80410c92f6db2 2026-11-23 ASoC: amd: renoir: Fix acp_pdm_dma_close() being skipped on rollback
+b21f005e4716a64199f0dfa7b7dc5c5e447f59b1 2026-11-23 ASoC: amd: vangogh: Fix acp5x_dma_close() being skipped on rollback
+3dfefee5a4a14cd267edcd74c90749dd224eff98 2026-11-23 ASoC: atmel: atmel-pcm-pdc: Fix atmel_pcm_close() being skipped on rollback
+7fcc8e553cc0207486751475cdbabfc5047ca5d4 2026-11-23 ASoC: imx-pcm-rpmsg: Fix imx_rpmsg_pcm_close() being skipped on rollback
+a7eea194810d6b259ca67f5efdd6bea480dec2f7 2026-11-23 ASoC: atmel-i2s: fix MCK generator error handling
+b7be1fe27218ddb0e97a5008ceea0868f3536782 2026-11-23 ASoC: atmel-i2s: use optional API for muxclk
+177105595c019ad9a56156fc043993113e6a6835 2026-11-23 ASoC: atmel-i2s: use optional API for gclk
+7ee026550baa36cd38cfef2400072d0aa57ebe25 2026-11-23 sh: sh7785lcr: Register the PCA9564 controller as I2C bus 0
+bf5f9969b5d8b1bcfd617601a07fe387a6fe37bc 2026-11-23 lib: validate in-memory LZ4 chunk length
+1b9930ebec9dc92b3cce3231dcb9ed8ebd5da7dd 2026-11-23 ocfs2: retain all security xattrs during inode creation
+054916b3dc1f27b24d1c5af6cc02f46d877e4da0 2026-11-23 ocfs2: fix possible deadlock between nfs_sync_rwlock and fs_reclaim
+cff711aeeaebe97c890811570432c1a9b38b0507 2026-11-23 ocfs2: validate chunk and block counts of the local quota file
+563307b927e5fb68fe708614e63f4124fb3218c1 2026-11-23 ALSA: pcm: Fix driver_tstamp value reporting
+b17aba4e10dcf29d86d1160b13c74b2af171fa11 2026-11-23 ALSA: jack: Fix kctl free at error in snd_jack_kctl_new()
+9ed37dc5d76bcd3ed5289f7487b6d048831fed5b 2026-11-23 ALSA: line6: Use kzalloc() for PCM buffer allocation
+dad9ecc05e53f1dca7d47124f03b223b2f3a3828 2026-11-23 ALSA: vmaster: Serialize hook registration with control callbacks
+08dd290eedd072a7f893246805d9aed1b12d4385 2026-11-23 ALSA: usb-audio: Use fixed control index for us16x08 mixer elements
+96cdcc8636c3bbfe37bb9eb72d83439712d9bb1c 2026-11-23 thermal/drivers/sprd: validate the sensor id from the device tree
+10c237b58b03d10ad2369dc77eede4eddc38b18b 2026-11-23 tools/thermal/tmon: Fix string truncation warning in optarg copy
+b98535842a4ec710397fd3c88bb151edaca5fee3 2026-11-23 thermal: ti-soc-thermal: Fix the return value in ti_bandgap_get_sensor_data() kernel-doc
+4fe760dc1423a055c47fdbbdd2b55c0c39d8be33 2026-11-23 ipvs: fix buffer overflow when sending sync messages
+f6b2626d142bb17df3469c7406ebd8e1c04ec309 2026-11-23 ALSA: pcm: Unlink substreams before releasing them
+60e045218e74c105f51f3299acecda058b9eb2ed 2026-11-23 serial: pmac_zilog: report received breaks
+5d2644467e2f199df2498591f945dba2c43452ed 2026-11-23 ASoC: codecs: wm8990: Fix definition of right input PGA controls
+adb02f35d1bc6197fae56fac998ab5d3a8fe58e9 2026-11-23 ASoC: codecs: wm8990: Fix definition of LOMIX AINLMUX Bypass Volume control
+b6b7e3a7cd42984d45a368239679652179c3f8a5 2026-11-23 ASoC: codecs: wm8991: Fix definition of right input PGA controls
+62a071950f5dd597739a660bdab358977bb94714 2026-11-23 ASoC: codecs: wm8991: Fix definition of LOMIX AINLMUX Bypass Volume control
+4761d722401ede50879a6489a337474ea284efda 2026-11-23 ASoC: codecs: wm8983: Fix definition of ADC 128x Oversampling control
+0cf58b495e695442040c28425bfca2ca0457912b 2026-11-23 ASoC: codecs: wm8985: Fix definition of ADC 128x Oversampling control
+96e4c2a3c6352bd8ac9125d9832c13132c19d3ee 2026-11-23 ASoC: codecs: wm8994: Fix definition of WM8958 noise gate hold time controls
+eae80446a4b230f9a075ac1e39a1169fcf421fff 2026-11-23 ASoC: codecs: wm8955: Fix definition of Treble Cutoff control
+b12c5a4dda6bf42145c0c31c88e5e7e8e8f04739 2026-11-23 ASoC: codecs: wm_hubs: Fix definition of MIXINR to MIXOUTR volume control
+17db2a460d79271cda1712deec0f8fe9d97a576b 2026-11-23 ASoC: codecs: wm8737: Fix definition of zero cross switches
+aaa0dc7b2ae6408c88369bdaf60e7182e26fc68f 2026-11-23 ASoC: codecs: wm5100: Fix definition of EQ3 Band 1 Volume control
+2636e5efb15acb2c8f5a62688e932a27ccae44c4 2026-11-23 ASoC: codecs: wm8750: Fix definition of ALC Capture NG Type control
+e160717d45f33eb52d2b3f0824a947810b0a2f3d 2026-11-23 ASoC: codecs: wm8510: Fix definition of ADC Inversion Switch control
+4cca3c4aaa94314228cf9891b03e841aa0f77116 2026-11-23 rpmsg: mtk: release channel OF node on device teardown
+dd9023f0959c5ccbb4ecb32af6468681aba5598b 2026-11-24 Merge 4cca3c4aaa94 ("rpmsg: mtk: release channel OF node on device teardown") into android13-5.15-lts
+057cdba176dcfd18ac0bbc36955c21ef5fa9c440 2026-11-23 rpmsg: core: add API to get MTU
+682f6d723f48a6e678970668cdfe1caeb29feaae 2026-11-24 Merge 057cdba176dc ("rpmsg: core: add API to get MTU") into android13-5.15-lts
+499a961e779d425bd78bc68a40d903552031f7b1 2026-11-23 rpmsg: virtio: Remove uncallable offchannel functions
+1fe18c0f753756a8cf0fd8b0235c2feb0eaeab2f 2026-11-24 Merge 499a961e779d ("rpmsg: virtio: Remove uncallable offchannel functions") into android13-5.15-lts
+d06636247af7f232f17541159c30490911667b2a 2026-11-23 rpmsg: virtio: EPOLLOUT support
+28ef1f93d12de5af84739faeb4ed29d90fee4983 2026-11-24 Merge d06636247af7 ("rpmsg: virtio: EPOLLOUT support") into android13-5.15-lts
+470bea7b52c17e0a94a691a748544bd5ed264b05 2026-11-23 rpmsg: virtio: fix error handling in TX buffer wait
+fe64577e91443b7e0fb69c13b02a585e8650e78b 2026-11-23 ARM: 9492/1: alignment: fix LSR #32 and ASR #32 offset decoding
+c3ad64b8bed711626d757637dadca72d2451c29b 2026-11-23 ARM: 9519/1: dma-mapping: Fix wrong free function in __iommu_alloc_simple() error path
+bce2459244f9b4faa2f4e715c94ecf95b5b38d75 2026-11-23 PCI: Fix out-of-bounds MMIO read in nvme_disable_and_flr()
+40e77e4130cbb8eebff9596266e6495514441fb3 2026-11-23 Bluetooth: L2CAP: hold chan in l2cap_ecred_conn_rsp()
+a901025d38ceca77f8bfe15ae9223c0d082992a0 2026-11-23 Bluetooth: 6LoWPAN: Use RCU-safe device list removal
+e724a75e6319437e4329c6fb0001dd3d83dd5bb2 2026-11-23 Bluetooth: Add missing newline to bt_dev_{err,warn}_ratelimited()
+1ddd195e76a110c7e5a15dc353430a94537a370b 2026-11-23 Bluetooth: hci_core: Keep RCU protection through LTK filtering
+e790719381d50db342dc1378310918500031a549 2026-11-23 Bluetooth: 6lowpan: Drain RCU readers on registration failure
+80865e6468138481e0610ff7d29029126e03039d 2026-11-23 Bluetooth: btintel: propagate version TLV parsing errors
+af596b7c02c03d3d2e6df20aba2d600380bc19bd 2026-11-23 Bluetooth: btintel: Zero version data before parsing TLVs
+d32a499229434ce14333ccf11ad9c1a80bffa5d7 2026-11-23 net: selftests: use skb_share_check() in the loopback receive hook
+8c2b21ac00a4bac9f5268f90dc6dbf9a9c8e81c1 2026-11-23 net: stmmac: selftests: use skb_share_check() in the loopback receive hook
+722ed62da1947e230bbca87c4c24b1c9ba6d6bae 2026-11-23 net/mlx5e: use skb_share_check() in the loopback selftest hook
+2215058e08955a60fc845d9ad12519087ad15947 2026-11-23 scsi: libsas: Fix out-of-bounds memcpy() in sas_ssp_task_response()
+b0edb56f4c497dccc5da460fec6c4bda9a1dd2af 2026-11-23 dt-bindings: vendor-prefixes: add Ambarella
+286c9a949aa1651a72f8418fa25b194444dba9c8 2026-11-23 ata: libahci: re-enable FBS after error handling on a port multiplier
+fae70acea22713c02737a0268af291127cc210f1 2026-11-23 net: axienet: free outstanding TX buffers in axienet_dma_bd_release()
+101b0d0fcccaefbe3bb327a34907d06b6b5e67a0 2026-11-23 IB/IPoIB: Cancel normal flush work on device stop
+b89782036d1ce5f3877b5b8df499908d27008683 2026-11-23 irqchip/gic-v3-its: Clear vpt_page after freeing the pending table
+77654c93734f58795fd10b028412692feeef9eb1 2026-11-23 irqchip/gic-v3-its: Give the percpu rdist struct its own flags field
+1ccb23a4e2cad0cfe35981b5527a36f7c34faabb 2026-11-23 irqchip/gic-v3-its: Postpone LPI pending table freeing and memreserve
+0fa14c7519e54f191bb03d7d3766472b00f9ab24 2026-11-23 irqchip/gic-v3-its: Reset each ITS's BASERn register before probe
+b18e3851ca6107a16a596ebd27e6092f72c8ed1b 2026-11-23 irqchip/gic-v3-its: Use irq_domain_create_hierarchy()
+f08cb29510cb1f3ce33128d09bceda667b86d833 2026-11-23 irqchip/gic-v3-its: Split allocation from initialisation of its_node
+ec00393a60ab5bd9f32781bc3fcbc24201abfd0d 2026-11-24 Merge f08cb29510cb ("irqchip/gic-v3-its: Split allocation from initialisation of its_node") into android13-5.15-lts
+a8d597df618904cfe4882a0d72d46d84e14adfa3 2026-11-23 irqchip/gic-v3-its: Share ITS tables with a non-trusted hypervisor
+c185f70d5e8741744b8ac5ca3bcd41bcf7271463 2026-11-24 Merge a8d597df6189 ("irqchip/gic-v3-its: Share ITS tables with a non-trusted hypervisor") into android13-5.15-lts
+9939115ae12a59d669357f2bca9fd53a6fe825a4 2026-11-23 irqchip/gic-v3-its: Don't free a vPE table shared with another ITS
+3a1f50f57a95a8feb06ffaab2ecedf9065d64222 2026-11-24 Merge 9939115ae12a ("irqchip/gic-v3-its: Don't free a vPE table shared with another ITS") into android13-5.15-lts
+dc02c5fd170c84b4b38081c35c52d9f596d52785 2026-11-23 irqchip/gic-v3-its: Don't free the tables of an enabled ITS
+e09eaf49ffa9098d32631c42babd3ac252de7d64 2026-11-24 Merge dc02c5fd170c ("irqchip/gic-v3-its: Don't free the tables of an enabled ITS") into android13-5.15-lts
+ad013c6b6bad2485a52e0bd6a4720551e34db57b 2026-11-23 ALSA: pcm: Use deferred fasync helper
+c59cc0975e8f3db89e5e913a19e4f9ecfcf09945 2026-11-24 Merge ad013c6b6bad ("ALSA: pcm: Use deferred fasync helper") into android13-5.15-lts
+ace34a5be975b0f1ae6878a7dd536c4929473765 2026-11-23 ALSA: Add simple refcount helper functions
+7a4cb4b85235214360ce8c608db05bfb891e6d3a 2026-11-24 Merge ace34a5be975 ("ALSA: Add simple refcount helper functions") into android13-5.15-lts
+220edbb1806a43a45e9f51a6cc68c54d58c583ee 2026-11-23 ALSA: pcm: Add refcount for races between drain and unlink
+804a134b24ae8774f05f1331008e8a24f17be2ae 2026-11-24 Merge 220edbb1806a ("ALSA: pcm: Add refcount for races between drain and unlink") into android13-5.15-lts
+a11ebd6481098dd62ddc18efaed25bf20668c65c 2026-11-23 RDMA/rxe: reject IB_WR_REG_MR from user QPs in rxe_reg_fast_mr()
+fe80448c210e744058fa0ab64ecb38e5385e7765 2026-11-23 RDMA/rxe: Move AV from rxe_send_wqe to rxe_send_wr
+31991156726ad659cd74b33097f0bde0c7950759 2026-11-23 RDMA/rxe: Change AH objects to indexed
+6c35a4dd8b23ebdad3a7d6f5170d0846e83c50fc 2026-11-23 RDMA/rxe: Create AH index and return to user space
+56f6c17bd28dce96a908867b084637d278f54dba 2026-11-23 RDMA/rxe: Replace ah->pd by ah->ibah.pd
+5506a43640d84f6370f5140829cfc21e98e82c91 2026-11-23 RDMA/rxe: Lookup kernel AH from ah index in UD WQEs
+a5ff2bf5dc404ac2283953e146178a060c563378 2026-11-23 RDMA/rxe: Change variable and function argument to proper type
+1eecda1dfacdb59866431a51a9c900ab44c1c39f 2026-11-23 RDMA/rxe: Fix ref error in rxe_av.c
+d84a0c2f2399daaf55ab7f0b4a0c96a1e9b3ca0e 2026-11-23 RDMA/rxe: Replace paylen by payload
+d7bc85182be87f8a4a5418f12e3378d790cae630 2026-11-23 RDMA/rxe: validate inline sge_offset in finish_packet() before indexing inline_data[]
+628515523e9aa9c9e8d2c08c2bddb09e399906b4 2026-11-23 RDMA/rxe: bound the WQE opcode before indexing rxe_wr_opcode_info[]
+182e3635d217678be47d9b6ca8fe4269a9b12e74 2026-11-23 ALSA: core: Serialize snd_refcount put and sync
+ce3455b95571bb414be411b7e788febfce37467f 2026-11-23 kselftest/arm64: signal: copy each test binary only once
+5827c73a234d5a85f654abc77fd64a6dcf013a35 2026-11-23 IB/rdmavt: Fix error unwind path for qp_priv_init() in rvt_create_qp()
+40e8935061c4b109757b2a5ffbeccc5bd99a9b2a 2026-11-23 RDMA/irdma: Fix FRWR IRDMAQPSQ_PBLADDR field population
+caa82db5cf211ecf6a9add2f42215b4dd8884330 2026-11-23 selftests: keep the build status from wrapping to success
+a351a631945fd9755b2fe81039e21f0b8076cd97 2026-11-23 ASoC: remove unused substream in macro soc_link_mark_pop
+71f6b3d484c8596096bcc496f0ac203630583a5c 2026-11-23 ASoC: soc-link: Correct stream stop operations in snd_soc_link_trigger
+6b2e84d1725728d8c4085bea0d1a0c37d3012ee3 2026-11-23 ASoC: ops: Fix return value in snd_soc_limit_volume()
+28343c94f37255931407975ae8907c5ceb106039 2026-11-23 ASoC: soc-ac97: Fix error handling in snd_soc_new_ac97_component()
+46b898974fae6e3e6e55634cb30cc79b0d138feb 2026-11-23 ASoC: soc-component: Fix return type of snd_soc_pcm_component_pointer()
+ac52da7db03b709e6d252c1f00b966da0439319f 2026-11-23 ASoC: mediatek: mt8195: make several arrays static const
+4030e9083d586ec527e6f511f8d47b072b7d336a 2026-11-23 ASoC: mediatek: mt8195: Fix register access clock error handling
+de706e6c311dd2ed650d68ff6ce3aae22ca53331 2026-11-23 ASoC: mediatek: mt8195: Fix timing system clock error handling
+93e4ec9efd2624183fd7165037bb6e2fb2115085 2026-11-23 ASoC: mediatek: mt8195: enable apll tuner
+11dbfcaf44e196c8ae2138639a113ae38900f975 2026-11-23 ASoC: mediatek: mt8195: Fix main clock error handling
+0d64168e209f7ae0ecd37edc74ffdc1628e07b33 2026-11-23 ASoC: mediatek: mt8195: Fix paired memif clock error handling
+0e7c7a076b0ae1e774d86868f69a941b5116e6cb 2026-11-23 ASoC: mediatek: mt8195: Fix FE startup error handling
+544ad20129611add55b47f9057419f329b3d863d 2026-11-23 ASoC: mediatek: mt8195: Check paired MEMIF clock enable in FE trigger
+91e4cf4b1cede568ece5f63a5b82061594e01c09 2026-11-23 ASoC: mediatek: mt8195: Fix runtime resume error handling
+2e393521b3ccdaa9adf137599069ea97edd1e80d 2026-11-23 ASoC: mediatek: mt8195: Remove unnecessary print function dev_err()
+78fc0e71bd9d3f96bc06a733767f6ddb259a7c70 2026-11-23 ASoC: mediatek: mt8195: Propagate IRQ lookup errors
+aecac958835704d9542c9080ac9ed06ea4474e70 2026-11-23 ASoC: mediatek: mt8195: Fix ETDM MCLK error handling
+5dd9db63e649e6eb710a52c35759d6aa05c2b326 2026-11-23 ASoC: mediatek: mt8195: add dai id check before accessing array
+579fcdd6d5b9366bf183975351bc845e17c8c2cd 2026-11-23 ASoC: mediatek: mt8195: Fix ETDM startup error handling
+33f2b0afe7b26105adeefe3433ca3656f6b78b0e 2026-11-23 ASoC: mediatek: mt8195: Fix HDMI TX startup error handling
+74ce1378c8e589bbb8bb7cb95cce2cba74775408 2026-11-23 ASoC: mediatek: mt8195: Fix ETDM probe error handling
+0657da6677b444ba20c20c5adb8578de29287bca 2026-11-23 tracing: Print the bucket size as unsigned
+26487874c07547bef53dfb8adc48dd7d28d73f25 2026-11-24 Merge 0657da6677b4 ("tracing: Print the bucket size as unsigned") into android13-5.15-lts
+98a1a751743c3a8fd9bd05518125229a9a6cc478 2026-11-23 tracing/histogram: Document expression arithmetic and constants
+2d8bf059248618b14aa211fd378940ba35564e53 2026-11-24 Merge 98a1a751743c ("tracing/histogram: Document expression arithmetic and constants") into android13-5.15-lts
+c938512b74cf1dcf649329f5bedbc9f7008d89d0 2026-11-23 ALSA: sh: aica: Fix spu_memset() stride
+8f935b1e2858800e633b5fe64c6b53abb2360ad1 2026-11-23 net: sparx5/lan969x: do not read past skb->len when injecting a frame
+f7c18e3f445f4f9a6c43a2aa18ae4db6e605581f 2026-11-23 net: fix frag_list leak in skb_segment_list() error path
+8b10e1b5b1d33f2fa1d78fb7a603edbc4c3dca41 2026-11-23 net/rds: include the scope id in the sendmsg connection cache check
+731eb01cb22eb2089612c1b7d913ba97e3372570 2026-11-23 net/rds: keep the connected peer's scope id apart from the bound one
+08a51a65739934578202360a0533d67d373a7a78 2026-11-23 selftests/net: Add SHA256 computation over data sent in tcp_mmap
+2678108de8378a9e2ce17bac1cc93505e2287470 2026-11-23 selftests/net: tcp_mmap: remove unused -k option and keepflag
+fd01ed96c286cadf51137e7b7ffc15b4cea16547 2026-11-23 net/sched: etf: initialise the sock_exterr_skb before filling it
+cad742f119eb8a357683db189596fe070e8a1c3d 2026-11-23 scsi: elx: libefc: Fix resource leak in efcport_init() error path
+d2e15eaac0b5ca659d2b96b9c318280aa5687f4e 2026-11-23 bpf: Propagate btf_add_type() errors in btf_check_all_metas()
+716c7516a0f0557c3b06b816d0c521ef65f9012f 2026-11-23 kernel/reboot: avoid potential deadlocks during suspension
+62a97d8f303b1ea640f3a5972f092c0effca49ec 2026-11-23 profiling: fix sampling step on 64-bit big-endian systems
+10a55f1605d187e2e96119abe76975386a718c31 2026-11-23 netlink: fix out-of-bounds bitmap access clearing stale mc groups
+fdb407c3105c2e7d41cd87f8a15516d99ae131ae 2026-11-23 ceph: remove unused field `i_cap_migration_resv`
+87ed172247c64facf66e9c68d4fe4e51eedee3e9 2026-11-23 ceph: mark the superblock active after mounting
+109def3c5188168e51b3d147538a2ca3acdf8265 2026-11-23 libceph: reject bad connect_seq in msgr1 READY reply
+e9573adb313945ae70dbc7a3256938930ea404fc 2026-11-23 thermal: Fix CPU mask truncation in power limit trace event
+f7b32acd91602f9e6677138174699c7d50621c8c 2026-11-23 net/sched: gred: keep the qdisc lock while updating the table
+bab054f387740c00fbad378336995b8df59e08ad 2026-11-23 net/sched: taprio: unwind the netdevice notifier if register_qdisc() fails
+5e5cc7a23cd4a5cac2fabe5867c0971264b0554a 2026-11-23 clk: lmk04832: Handle reset GPIO lookup errors
+4eb55e2e6fd7d851941066564f77be4f13310061 2026-11-23 clk: cdce925: Size the PLL child name buffer for any int
+5307745159b2aff9517f495924a567ce01a523b1 2026-11-23 tipc: fix refcount panic in tipc_rcv() when receiving shared skb
+4007716042732e2fd6b356bd8c9032fb899fc3b4 2026-11-23 pppoe: drop discovery frames with no MAC header
+9ed684fae0d8d31cc4759d6efd7fb27469277363 2026-11-23 net: atlantic: Unregister before clearing RXNFC rules
+859cb228907cc427eda438fae8ac4bf7015bc656 2026-11-23 net: usb: cdc_ncm: don't enable BHs in tx_fixup under netpoll
+9db57c22dc55609ffc0b663b864d3363c48fa231 2026-11-23 net: usb: cdc_mbim: don't enable BHs in tx_fixup under netpoll
+c50da136d7f2c8ebf26f40e86b09838d2512e246 2026-11-23 ALSA: usb-audio: Add correct datainterval in the quirks-table for Microbook II
+50ee89b116c96f7d285633a082bc0a703bda9c7e 2026-11-23 net: tun: hold napi_mutex when deleting NAPI in tun_detach_all()
+2d2dd95648111057ed6cade221065525d9359c11 2026-11-23 net: rds: add missing __init/__exit annotations to module init/exit funcs
+858193065684f6a830d290ee814ea2f3272ad95a 2026-11-23 rds:Simplify the allocation of slab caches
+4626602ff588a37c4180e953571547d16c0feefe 2026-11-23 net/rds: do not initialize transports after rds_init() failed
+83c934f19095aefe5fe194c3061a2c5209052da8 2026-11-23 net: xps: bound the cleanup loop by the old map's num_tc
+576b50a7dde0969c4c742e14940ddb1aabb1a732 2026-11-23 x86_energy_perf_policy: Fix optarg keyword matching
+b79d8fe980999b585d29f57d5cf747f85087e96f 2026-11-23 x86_energy_perf_policy: Cleanup: Check fseek() in VM path
+5860bb99d5f39507ad11ed0ff9555354ec3a9adc 2026-11-23 perf mmap: Use the head selected by read_init
+db1a13023da1619859344265ff8fc5596ee43408 2026-11-23 perf mmap: Preserve the consumed cursor in forward mode
+c2f63f36014e4002767e444081059283cdbe2763 2026-11-23 net: dsa: mv88e6xxx: fix 6351 family statistics snapshot
+3891dd027f70132be5a06357fb9dd1144e225bf5 2026-11-23 usbnet: fix EVENT_RX_PAUSED race in usbnet_skb_return()
+0c94c0a9ee19a3a1ca46e5c9a2e9a4900278c0ff 2026-11-23 bpf: Fix out-of-bounds btf->types write for split BTF
+6914b0fefb70a4e0239138814c47ad68ba4f4dca 2026-11-23 ASoC: xilinx: formatter_pcm: Fix read-modify-write of AUD_CTRL in hw_params
+2e8c8c6ff43ca4cf52c82470e72bd73ddd660b87 2026-11-23 nvmet: prevent double-free after metadata SGL allocation failure
+912aced00520607b058451ad05d2b42cd4041f7f 2026-11-23 nvmet: protect nvmet_ports_list with nvmet_config_sem
+95760b4b60e23ea3ccacb2becbdfc96aae98f056 2026-11-23 nvme: add TCP TSAS definitions
+6a8835e61ad25e9db5b55f31ea07b170d8e484da 2026-11-23 nvmet: make TCP sectype settable via configfs
+7d1118f62d0c7bfb46300257a2fae9a61a8e090c 2026-11-23 nvmet: use the enabled transport when disabling a port
+f1fc1b2f8aaf6cd0df892eaf6c24ac70ad247e3e 2026-11-23 nvmet-tcp: stop listening when a port is removed
+c00bba2bc0c7c9a182ab18541afab0bc7e83c191 2026-11-23 nvmet-tcp: don't read a removed port at Connect time
+c004d5911d19d6695578164ee723efd2ec3a561d 2026-11-23 nvme-loop: don't BUG() if a scan runs beside a reset
+f88ffd310f90809d5f0fa6840898d4746be67e25 2026-11-23 nvmet-rdma: flush nvmet-wq on module exit
+1fecac24f5e89cb93ae9991476c2fef3812987d0 2026-11-23 nvmet-rdma: disable interrupts under rsp_wr_wait_lock
+8ad99847a4404d6511e9dc96d3424145594dc878 2026-11-23 nvmet-rdma: fix double puts after a failed RDMA WRITE
+6c6d541fdc556659d6e8d6d608d38fe03bbd82cd 2026-11-23 nvmet: don't clear sq->ctrl for a Connect with sqsize 0
+1a404954130d2cafba1563fbc77f2b7a87a443d2 2026-11-23 blk-throttle: don't truncate the cgroup v1 iops limits
+419eac222e0b46faee9ef95768ec707a4aaa5958 2026-11-23 blk-cgroup: fix root io.stat byte counts on 32-bit
+dc05db00fff80eb47abc6f530202a5729cc1e574 2026-11-23 net: dcb: initialize PFC value before calling getpfccfg
+ac642693868c4f5131517080aaa179878304ee32 2026-11-23 rtc: s35390a: Add missing newline to dev_err
+886babdb90b23a2c7b9a7936dca2195ec1d9798d 2026-11-23 rtc: s35390a: Fix alarm not disabling
+50f288221693b4cf137fe639689c74b51d128814 2026-11-23 rtc: add alarm related features
+880750db5ba3ea2214d520ffc0a7f2b801b6a489 2026-11-23 rtc: s35390a: let the core handle the alarm resolution
+aa27984d5f7574ea4958af9ed9d0348fb119b29a 2026-11-23 rtc: s35390a: Remove the unneeded result variable
+19daa250e39dcb9f02d67a5613b3ba01c0c00307 2026-11-23 rtc: s35390a: drop needless struct s35390a::rtc member
+c3471d2ac899bfdca031b4068d8c9ed3ae43b6fa 2026-11-23 rtc: s35390a: use u8 instead of char for register buffer
+3da503960a6d55fd4608dceaa03add19222b4748 2026-11-23 rtc: s35390a: fix typo in comment
+058683ea15ec9c608228ef6581550a51a026f967 2026-11-23 rtc: s35390a: Read 24-hour mode on access
+179c1c3c2adccf55743e00dc5bb073f9ed260ec7 2026-11-23 block: fix use-after-free of the disk in sync_bdevs()
+2635fea90464169f9877fef23e6724fa6f8cf51e 2026-11-23 blk-mq: keep sharing tags fairly after a queue update
+00cd90f87a1a98f37a78394f7861d61505802685 2026-11-23 block: partitions/mac: compute the sectors in 64 bits
+ca866e68905ff7a436f48de95c02570f51127553 2026-11-23 drbd: take req_lock to skip the initial sync as peer
+a57f68e4de6316bbed0879b5609434177c6ed4ac 2026-11-23 rnbd-srv: simplify bio mapping in process_rdma
+de61dd39ee462f2a6d6a4ddb8a266df71715caed 2026-11-23 rnbd-srv: remove struct rnbd_dev_blk_io
+f86574ab3eb57f39570557d1999871c137f0b9ef 2026-11-23 rnbd-srv: remove the name field from struct rnbd_dev
+49f610e56795fe59acbedb673288606a4d6219ba 2026-11-23 block/rnbd-srv: don't free the device on a sysfs error
+fedc9790a6244a78dddd7960624ad9d00cc1a483 2026-11-23 block/rnbd-srv: drop the sess_dev kobject unlocked
+288ceb861da6737eb235379424799b180534c6c3 2026-11-23 block/rnbd-srv: Replace sess_dev_list with index_idr
+c9b7ab9359918764e965f6dd1c6114bdb82a5f8d 2026-11-23 block/rnbd-srv: rename one member in rnbd_srv_dev
+09a61095f582500ccface75a664bae226522ad74 2026-11-23 rnbd-srv: publish the sess_dev at the end of OPEN
+1c5791e8d9a7d5a31446a8a4e5cea8b9eb14c7ed 2026-11-23 selftests: net: txtimestamp: fix out-of-bounds read in raw UDP checksum
+3cd8124997fd5e32199faa08e4428ca0e13553a3 2026-11-23 apparmor: report a label allocation failure as -ENOMEM
+fd8d9bdfd2cf000bf3a99b1d1ed9000c058989f7 2026-11-23 apparmor: Fix namespace reference leak in __aa_find_or_create_ns()
+0e5a0f01e9b6cc1866305972eec902dd5f82a0ad 2026-11-23 net: bgmac: fix TX DMA unmapping and slot cleanup
+ba645fbee74d79f166e1e35f32cef2c6cdd006e9 2026-11-23 netlink: check sk_rcvbuf before charging the dump skb
+5845b554a24fbf3236fd77f16b167c780514fc05 2026-11-23 watch_queue: keep info_id separate from rcu_head
+396ffe09bc6a6073f13518ba85963f1fdbc252e3 2026-11-23 splice: retry tee() instead of returning 0 when it races
+0f8219d39fa516b3647297fd9abde2cade837fc7 2026-11-24 Merge 396ffe09bc6a ("splice: retry tee() instead of returning 0 when it races") into android13-5.15-lts
+64b45e9ef33b037a66b3ffafeb8909c00272b4a1 2026-11-23 ucount: read the parent ucounts before dropping the rlimit count
+73a2e84c093794dfc04d60c87fb2fc51eeea1b0f 2026-11-24 Merge 64b45e9ef33b ("ucount: read the parent ucounts before dropping the rlimit count") into android13-5.15-lts
+6530d5f7b6bad9e9eb8a088e921cd958a27f6f02 2026-11-23 rtc: ds1685: arm the wake-up alarm at power-off only if an alarm is set
+0c703a0e1ef5e9f41c0bba4d71e3f054fa0af483 2026-11-23 rtc: ds1685: do not sleep in the power-off handler
+16ad048bda8546bc7feb50a733dfbe0d601c0a1b 2026-11-23 libbpf: fix cross-endian build with newer libbpf
+9a5ebb0bc5bbede385ac6af88a031a61b06cabac 2026-11-23 PCI/sysfs: Decouple acpi_index from the optional device name element
+2595da7b8ed6a80da8a232cb0279d77d2264aa17 2026-11-24 Merge 9a5ebb0bc5bb ("PCI/sysfs: Decouple acpi_index from the optional device name element") into android13-5.15-lts
+24e5febdb6c5c6f3d3a80b446274d081fcf5e448 2026-11-23 irqchip/gic-v3-its: Fix over allocation in itt_alloc_pool()
+8d27ba469922adb9e09af9426aae8887678cba24 2026-11-24 Merge 24e5febdb6c5 ("irqchip/gic-v3-its: Fix over allocation in itt_alloc_pool()") into android13-5.15-lts
+5d8a2fd0c8e965b195aa7de3dcd0d20f35c1e479 2026-11-23 tracing/histogram: Wrap remaining shell snippets in code blocks
+e2ef2a69de0edf8410da24ce9a59bafd95752fd3 2026-11-23 selftests/net: fix typo in tcp_mmap
+b03e50da83ce1b33a167c4bdaa9228c377e19037 2026-11-23 kconfig: initialize sym->curr.tri to 'no' for all symbol types again
+de5a9a610ecaab2a148321251487157b6670609a 2026-11-23 irqchip/gic-v3-its: Restore quirk probing for ACPI-based systems
+37a525b90205d3230b7f592ec858d64e14c894ea 2026-11-23 nvmet: do not return 'reserved' for empty TSAS values
+b21f23b2302e67e3712214e1d064ac19e4ed28e7 2026-11-23 selftests/net: fix EVP_MD_CTX leak in tcp_mmap
+5c4248e448fcbb8850007ee0bf348d4dd7540bde 2026-11-23 irqchip/gic-v3-its: Fix its node leak in gic_acpi_parse_madt_its()
+fcdd525cf987197f7d9235902ae53f67b4d58cf3 2026-11-23 dmaengine: dw-axi-dmac: Fix uninitialized variable in axi_chan_block_xfer_start()
+cca849a1a18e620bbb214dfe34c0c87394d5331e 2026-11-23 tracing/histogram: Fix documentation inline emphasis warning
+58d0b805151767778fefbb329c555511e998d71a 2026-11-23 docs/process/howto: Replace C89 with C11
+56a9c92e4098d7083ef1bfc64442acc3e093608b 2026-11-23 seq_buf: Make DECLARE_SEQ_BUF() usable
+65b5db050b8c52e41e57e617747d196a4ab39855 2026-11-23 printk: Fix LOG_CPU_MAX_BUF_SHIFT when BASE_SMALL is enabled
+a078be0458f03b3473ccc3304bd46a86927d990c 2026-11-23 seq_buf: Do not print an empty line from an overflowed seq_buf_do_printk()
+0d7dc6a80f65d2a398da9ea6bb592ec6c687fa58 2026-11-23 ASoC: mediatek: mt8195: Fix tuner clock error handling
+4f2df9a01754521fbba3493e8ad91ef65515e68c 2026-11-23 Linux 5.15.226
+52f96c99c39e88251405a7b996c5a3a91c9b30a9 2026-11-24 Merge 5.15.226 into android13-5.15-lts
+408c4443707f61a184cd4f8b6839f1e6d0bb71f8 2026-11-25 UPSTREAM: usb: typec: tcpm: bound altmode_desc[] per iteration in svdm_consume_modes()
+6be72a77ffb9ca0de5c2077aaa3b5830b40ab175 2026-11-25 UPSTREAM: fs: add anon_inode_getfile_secure() similar to anon_inode_getfd_secure()
+f1d91793a2187e4aefbdc688ed8474c7bbd30acf 2026-11-25 ANDROID: wrapfd: Use anon_inode_getfile_secure()
+4510c3bad1500cd704678a5254757d1bfef4557d 2026-11-25 ANDROID: wrapfd: clear wrapfd content when re-wrapping it
+2d5023f075930027507bf5166a2625fd57d75a0d 2026-11-25 ANDROID: wrapfd: add wrapfd_{add|del}_listener() kernel APIs
+19bdf9ac3aaa328621937c3c6c28242e0c4e65fc 2026-11-25 ANDROID: wrapfd: add kernel APIs to take and release buffer ownership
+ba60b7990cb734c82b735226d83c00b5d664b20c 2026-11-25 ANDROID: wrapfd: change kernel APIs to return EOPNOTSUPP when not supported
+b9f620d2f08a13af7fd740f798d7d56daceaf630 2026-11-25 ANDROID: wrapfd: do not change ownership in wrapfd_{get|put}_mappable()
+f21745f2d04e2ca0011cd0e1a8d48e2199bd9f39 2026-11-25 ANDROID: wrapfd: fix input parameter checks
+be2eb41213585e66a02bd053ec823b0c263c50cf 2026-11-25 ANDROID: wrapfd: refactor file wrapping functionality
+584a0e3cf621ef640842c8ef22ff45472bbba575 2026-11-25 ANDROID: wrapfd: allow in-kernel owners to modify wrapfd
+740859ba60f6cfff432d30042c688196ef347b31 2026-11-25 ANDROID: wrapfd: add kunit tests for wrapfd driver
+3e43ff52376b0c678220b792dfb82ae995697c51 2026-11-25 ANDROID: wrapfd: polling support
+3012131d73065ffa261ec2c082f9c903ff4a6e91 2026-11-25 ANDROID: wrapfd: add repopulate ioctl command
+dc4efd2bad5018c6906d2ec66b8860f8337a7eab 2026-11-25 ANDROID: wrapfd: check for ownership when releasing it
+26e7a1a20b13a6d90b4d399aabd7ed8b6ffee58e 2026-11-25 ANDROID: wrapfd: disallow llseek operation on a buffer owned by someone
+b1edb6f778d92d524f6425f2f79c7b967b82811d 2026-11-25 ANDROID: wrapfd: check for ownership when loading a file
+8e28cd9618d5916babb1772771cad0864d1ca48d 2026-11-25 ANDROID: wrapfd: Do not copy wrapfd VMAs across fork()
+78f938caa007b0d697a36212ef43630a474d2aea 2026-11-25 ANDROID: wrapfd: Clear allow_guest on dead owner reset
+ddc45070fd72be7d38b4ff4ea2be5cee9b94c228 2026-11-25 ANDROID: wrapfd: do not leave context marked as used when lseek fails
+0d4d824c411a4c266dc6082b1c3090ec541f54d9 2026-11-25 ANDROID: wrapfd: Fix issues with releasing ownership
+e109047ee5907df074e84b9bae85152f4e7e2e9b 2026-11-25 ANDROID: wrapfd: Fix resource cleanup after publish_wrap() failures
+6d2fa0b04a7967a1ca65a827016eec431770257b 2026-11-25 ANDROID: wrapfd: Fix deadlock when invoking listeners on release()
+0e79e35002b3c5db9f847961c4015a03d5f9d7ba 2026-11-25 ANDROID: wrapfd: Only invoke on_release() callbacks after mapping buffer
+0066bd870b10ce801b7f22ac84caee933402230c 2026-11-25 ANDROID: wrapfd: Ensure wrap is not empty in wrapfd_put_mappable()
+1fb1e2df9d607464ad4c74a9cb0bd6b2fe298f6b 2026-11-25 ANDROID: wrapfd: Explicitly define max wrapfd monitoring descriptor counts
+a0ebc779fac0ccb6f5955ca6643b9b0489b53c08 2026-11-25 ANDROID: wrapfd: Update UAPI documentation and allocation call-sites
+9bb63c621b61a9d76d0c0ea8427b8ffefca8d8b7 2026-11-25 ANDROID: wrapfd: Track monitors by unique IDs rather than by fds
+38d0b7e25cc978f910102202dde9af4fbf0c9c2e 2026-11-25 ANDROID: wrapfd: Restore events if copying them to userspace fails
+fd52fb01ac9670419499d9b2547b0e2aeae1c1d0 2026-11-25 ANDROID: selftests: wrapfd: Verify VMAs are not copied across fork()
+9d99285e86a0bd75fdab2363336382f271e2e1d4 2026-11-25 ANDROID: selftests: wrapfd: Add map count fdinfo test
+2065b0f4ecfdb928009436d5abe911d84395f228 2026-11-25 ANDROID: selftests: wrapfd: Test guest policy reset on owner death
+512e62283388ccaefc76f90975933075486f8174 2026-11-25 ANDROID: selftests: wrapfd: Update ownership release test
+6fb28c8a95f0c0da4b55fed1770ada60e18223fe 2026-11-25 ANDROID: selftests: wrapfd: Add non-owner usage tests
+e04b2319111dae87b7ce1001589ccbf3d5d1114f 2026-11-25 ANDROID: selftests: wrapfd: Verify content is cleared after rewrap
+8ef19e20b1cb64bd7cfb37a958546dfeb976a3a5 2026-11-25 ANDROID: selftests: wrapfd: Use mincore() to detect mapping presence
+0029881f307cc4df3976ceda8070222c35148021 2026-11-25 ANDROID: selftests: wrapfd: Add behaviour tests
+00b08b93664b4468999fdda36f34c9a9000a8d18 2026-11-25 ANDROID: selftests: wrapfd: Skip tests when system heap is missing
+454274354062803d5ac0dae81ef747a7fca94ab8 2026-11-25 ANDROID: wrapfd: Export KUnit hooks in EXPORTED_FOR_KUNIT_TESTING
+89b51e5b6ac2d3d5465abe992e5b9643d627983e 2026-11-25 ANDROID: selftests: wrapfd: Fixes open() failure detection
+b1d0e43a34ebf3d696917e96f79e084d7df83698 2026-11-25 ANDROID: wrapfd: add tests for monitoring ioctls and polling functionality
+456e7619608f6e5f38a5c326219962c3c57fe58a 2026-11-25 ANDROID: wrapfd: add tests for repopulate functionality
+7a92f03973ff9a06ff4ae7c758e7696d736beb53 2026-11-25 ANDROID: wrapfd: selftests: handle failures when debugfs is already mounted
+803ac67ef43db9fb2cfee706ff2379a50690df08 2026-11-25 ANDROID: wrapfd: modifies tests for monitoring ioctls
+4449a0ca0d746e3a0c8ab5cabbba4c5431a0b945 2026-11-25 ANDROID: selftests: wrapfd: Use fixture variants to run CMA heap tests
+250db880f81670c6e80792a1d357199d9ad946cb 2026-11-25 ANDROID: selftests: wrapfd: Split run_tests() into TEST_F() cases
+b23e3e5fd877ff1952708b49753c06a22b3e71b2 2026-11-25 ANDROID: selftests: wrapfd: Update and expand monitor and event tests
+932d5cec25bf3f07be1d15bfa36db5eafb9257d3 2026-11-25 ANDROID: wrapfd: unregister listeners without the wrapfd file
+a4ffe94e91258cca88d24d446e9aff27f5a91eda 2026-11-25 ANDROID: wrapfd: allow non-owners to register content listeners
+17c0a5d0fa9570fed48e859646691dad2f7d9eb5 2026-11-25 ANDROID: wrapfd: add KUnit tests for content listeners
+7f98f530f933039017433ba6a2dbd5dec864d77e 2026-11-25 ANDROID: wrapfd: Return -EFAULT when monitor pointer fields are NULL
+74b1e37923d2914db6a75cbf2278c3750f58ebe7 2026-11-25 ANDROID: wrapfd: Reject zero-sized loads
+6710d5a7bb7413cc770896d9a2a504159fb078b3 2026-11-25 ANDROID: wrapfd: Document the behavior of the WRAPFD_EVENT_UNMAP event
+67f032e213749c0b3dfb68e838c2e4fbdae26b18 2026-11-25 ANDROID: wrapfd: Define is_wrapfd_file() interface
+afaf70aee648f5cefb60acf98c18855155d91da8 2026-11-25 ANDROID: wrapfd: Implement is_wrapfd_file()
+131b3b202efe7186e2ef93800787698743f8dec6 2026-11-25 ANDROID: wrapfd: Define the kernel API for guest policy
+53a572031871bda1e0b5cd98e7df185937810468 2026-11-25 ANDROID: wrapfd: Add wrapfd_[allow|prohibit]_guests()
+5acf12afaac686d8a76030aa0db4294559dcf44c 2026-11-25 ANDROID: wrapfd: Clear guest policy when releasing ownership
+c4cb7eee4b7852270a11038038219c107fc0759a 2026-11-25 ANDROID: selftests: wrapfd: Update guest policy tests
+4eb66f26bfe045e575cb8e720d3c7f2683df20da 2026-11-25 ANDROID: wrapfd_kunit: Add tests for the new kernel APIs
+783a5dccc48201b37f608790ace1b8d80b2608e6 2026-11-25 ANDROID: wrapfd: check direct I/O upper bound in init_io_req()
+8dabf53d1f293136a26b55ed77b2043f12e30fca 2026-11-25 ANDROID: selftests: wrapfd: Test multi-request tail bounce loads
+6f3c336a638cbdbabe3e5d9d89f035e1e0c810c1 2026-11-26 ANDROID: wrapfd_kunit: Skip tests requiring wrap creation
+33237d6b8d38d42444c79e2fba377a7e44dab13b 2026-11-26 ANDROID: wrapfd: Guard KUnit test hooks with CONFIG_KUNIT
+819d1f9470864b842b7d191fe54de4104855181c 2026-11-26 ANDROID: wrapfd: Switch to using bio vectors for direct I/O
+7f10d301a2991079a8f0cdae012be88fd43f939c 2026-11-26 ANDROID: wrapfd: Update wrapfd_add_listener() documentation
+5d87238bbc9f538b6fc75e123857b5a7bba2e0d4 2026-11-30 UPSTREAM: tracing: Reject incomplete event filter expressions
+912aaf6a20ccfb56f1aaa76436e4f824c1e76fdf 2026-11-30 UPSTREAM: HID: wacom: Use hdev->product in wacom_setup_touch_input_capabilities
+ff9f32f4bea5ef0acc618a43ad79d5d6f8ca43c1 2026-11-30 UPSTREAM: HID: wacom: Write shared touch initial status only once
+80c4e62c10236097e8eeaccc66e591215bdc2e07 2026-11-30 UPSTREAM: HID: wacom: Redesign shared sibling data lifecycle
+a0162a66da5aa41591d4a27f4594b450a525ad95 2026-11-30 UPSTREAM: HID: wacom: Advertise SW_MUTE_DEVICE capability prior to registration
+d43214905c46cb90f477969e92dfc62c5e98caf0 2026-11-30 UPSTREAM: HID: wacom: Setup SW_MUTE_DEVICE according to the order of input registration
+cb79f400c27976ca45b9bd814e14938101585ff5 2026-11-30 UPSTREAM: HID: wacom: Fix Use-After-Free in wacom_intuos_pad
+85b06e2e187c372c7b94677f9e1dcd348e0de578 2026-11-30 UPSTREAM: HID: wacom: Fix Use-After-Free in wacom_bamboo_pad
+44c653d7ee0b9e14bb6a839d33c92e999a5b2a5d 2026-11-30 UPSTREAM: HID: wacom: Access shared touch input by rcu_dereference()
+d6776e9f1865c4036fffb3d3f02a156d9bf5b62a 2026-11-30 BACKPORT: mm: vmscan: restore incremental cgroup iteration
+f6a86218cc5b93cded154b30dc5695780aaf8b61 2026-11-30 UPSTREAM: mm: vmscan: reset sc->priority on retry
+bd343994e82abd6ccf58c7e99fcdd806f4927f0c 2026-11-30 ANDROID: fuse-bpf: fix ERR_PTR fput crash and ref leaks in lookup paths
+4b55bc0340fbee0110279833899f536b3e2bc359 2026-12-01 Merge android13-5.15 into android13-5.15-lts
+ca361264aa28300398d4a704d67c6558e9920e3d 2026-12-01 media: uvcvideo: Undup use uvc_endpoint_max_bpi() code
+e37ed80ff5d694c515d03431e4ef8fd3933909bd 2026-12-01 netfilter: nft_ct: expectation timeouts are passed in milliseconds
+e3bc65b900fa1ed8df8d37ec3e8b6dca681ea972 2026-12-01 netfilter: nft_ct: move custom expectation support to helper
+6c0fca4e6fac38c043b5f1465fbec62a2d9f6fb6 2026-12-01 mptcp: fix UAF of child socket on listener close
+6f27bc4072cd1b4c451056244595bf8d28185fd7 2026-12-01 mm/khugepaged: preserve dirty bits when collapsing PTE-mapped THPs
+f63020862a86afe51ba34ddad3b87cde1a0c128c 2026-12-01 net: ravb: Fix missing rtnl lock in suspend/resume path
+c66133fe1bfb9a6a3b6d2a1b4b0757f44cdab9c5 2026-12-01 i3c: master: Fix recursive locking during device registration
+0d130edbf396afb64a12274b29614427dd3e44ed 2026-12-01 drm/amdgpu: Check cs flags.
+d2350da1299f563a796b55c7a555e2b295ea46b6 2026-12-01 ARM: OMAP2+: omap4-common: Fix refcount leak bug
+d90806ed34d6414024546ac74dfebe1d4748e497 2026-12-01 bpf: Drop inet_conn_established from lsm sleepable hooks
+0401cb86fa7e78f22804d650b87de8587ac1f495 2026-12-01 Merge d90806ed34d6 ("bpf: Drop inet_conn_established from lsm sleepable hooks") into android13-5.15-lts
+130fd4470d91cc906f5bb12ed8167b874bd95a00 2026-12-01 mm: page_alloc: remove ALLOC_NON_BLOCK from ALLOC_RESERVES
+eedf13720d8bf75daa60b8649202452bd0436048 2026-12-01 Merge 130fd4470d91 ("mm: page_alloc: remove ALLOC_NON_BLOCK from ALLOC_RESERVES") into android13-5.15-lts
+60400717b593d151ef0d1c0ea99708dfe60fdc05 2026-12-01 fs: aio: reject partial mremap to avoid Null-pointer-dereference error
+ce67d2af52e7dd350643da3e796eec19eda8024f 2026-12-01 udf: validate VAT inode size for old VAT format
+dcbbffbc7d3adfdd1c4cc8480384950ef427dde7 2026-12-01 udf: validate vat20->lengthHeader and VAT inode size in udf_load_vat()
+ae0731b721fc5bc3a9e0b9cbc3feb34fef7758cf 2026-12-01 Input: destroy force-feedback device on input unregistration
+a16409705577c6794ac8fd8507ad76e01e34b6de 2026-12-01 staging: media: atomisp: use array3_size() for overflow-safe allocation
+6fe05777da9cc049312230a35b15d5a963fa1ece 2026-12-01 fs/9p: switch vfsmount to use v9fs_get_new_inode
+6faa12e08345702501d669d37ba0625573a0a894 2026-12-01 fs/9p: rework qid2ino logic
+b6219bc163d46e3b3e5c14a3c8d63428b42e4cfc 2026-12-01 9p: skip intermediate directory entry name copy in p9dirent_read()
+8cf8f488ebaac6a3324f26bd2d6badec2c93faa3 2026-12-01 xfrm: zero-initialise km_event in the replay-notify path
+0cdc7767e9714e644366a82e6db3845f4851ab8c 2026-12-01 batman-adv: avoid WARN_ON for orig_ifinfo allocation failure
+5adaa517c25ce042c9b5290c3e1a2e3ae55ab85b 2026-12-01 wifi: ath9k_htc: start ANI when an AP interface begins to beacon
+34d621bbb5bb6297e0fb7a0ee463c98afbdbe662 2026-12-01 scsi: aic7xxx: Fix REQUEST SENSE allocation length on big-endian hosts
+dc6fe8c5ef63bf8fa76dda499ca12e121cf861a6 2026-12-01 scsi: aha1542: Remove unneeded scsi_dma_unmap() call
+ff6874d4a78bc3cbbde917f6071cb12bcd4b51b9 2026-12-01 gpio: omap: Propagate runtime PM failures in probe and request
+0a26e4032366abd154009cd8b3c5cd8bd84b4361 2026-12-01 btrfs: verity: propagate orphan insertion errors when enabling verity
+8690b22c1cdb1d8656f1aee14025b642c93bd522 2026-12-01 btrfs: scrub: fix lost wakeup and hang when cancelling a scrub that is finishing
+5d37fcb1d079790731917ad710ec62f09ecb7b12 2026-12-01 ptp: drain virtual clock sysfs operations before unregistering children
+f09f86c83d1d2678dd143b42c7119297eaf0eb0f 2026-12-01 ptp: unwind partially completed virtual clock creation
+bccdf773fd5fc548c07545a7e594d7316fb52b0d 2026-12-01 scsi: target: Validate REGISTER AND MOVE TransportID length
+b5c5005890ec8210f53c930956cf7cb52264d015 2026-12-01 tipc: reject attaching bearer of different media to the same occupied device
+c5f2d90b8a3e53f47518df441c11c35de610ab4f 2026-12-01 spi: pic32-sqi: fail transfer when the BD ring is exhausted
+991d26913d1fd607d7052a56c7649d0e40d91fca 2026-12-01 bpf: Don't let bpf_skb_adjust_room() raise gso_size to GSO_BY_FRAGS
+32f8d033044693f77f98da40ab206e38108cde6f 2026-12-01 bpf: Reject non-IPv6 packets in BPF_LWT_ENCAP_SEG6
+fdba5e05f778b9bba3a47b80915dca4267f70c24 2026-12-01 bpf: Limit the SRH length in bpf_lwt_seg6_adjust_srh()
+b94686f8c339f84ec128eb7c7939cdb546464964 2026-12-01 bpf: Don't look for the SRH again in the End.BPF helpers
+8f8283320db7bbd21adc9612c8c296c462ce0b40 2026-12-01 bpf: Move the MAC header in bpf_lwt_seg6_adjust_srh()
+9c806e44f45411212acc23cf0f044363e03e9f71 2026-12-01 bpf: Don't leave a stale MAC header in bpf_lwt_push_ip_encap()
+5f811231250a81da3a5218b9a7664def7e39d294 2026-12-01 bpf: Move the transport header with the moved headers
+1a797ab2611d6e9d1e2a0d77aa0d2fd974d13924 2026-12-01 spi: Remove unused function spi_busnum_to_master()
+6d5ae96e7c031a13379110ffa3f2ab735c0c94d9 2026-12-01 spi: Create helper API to lookup ACPI info for spi device
+450927587cad7df1e36e43a43349b18adff6b03c 2026-12-01 spi: Support selection of the index of the ACPI Spi Resource before alloc
+2f8e7333bd8c650e9594a3bd08f2e32e4ddac1c3 2026-12-01 spi: remove duplicate parameters check in acpi_spi_add_resource()
+6f162c382fdb05b80cbe32129cf1bd86f9184cfd 2026-12-01 spi: Fix ACPI SPI resources using relative path
+b0f1e830201a6fc2cb29b8e9cb79b5d5ba48bf7a 2026-12-01 spi: acpi: only look up the IRQ of confirmed SPI devices
+e874c6f8d3dd0369764b44db40b01011821cfadc 2026-12-01 bpf: lwt: Free the skb when bpf_xmit() fails to expand the headroom
+4d55db82f14624c76beb90fe851570afa9fe4c28 2026-12-01 net: stmmac: copy XDP metadata in AF_XDP zero-copy RX
+8508b4cb7331d9ba25bb21662e4426581cbfd5f5 2026-12-01 sfc: ptp: drop the stale frequency reset in efx_ptp_start()
+187dc2e974e4f15805f3fe96f1e04062a112621b 2026-12-01 sfc: ptp: serialize host and MC synchronization transactions
+686fcb23cc311e7e76cf4edce587144e544cd892 2026-12-01 sfc: ptp: avoid racing PPS timestamp updates
+23482669dc03ebdb0743260728d522b7a1f21ae9 2026-12-01 vhost-scsi: preserve event ordering
+142f078797b51a0c2cd6b62f025b5399892b33b5 2026-12-01 vhost: reject invalid IOTLB update permissions
+3aa8c512629d0661c1fe959805c9970e08385a0a 2026-12-01 regulator: qcom_spmi: Drop unnecessary of_find_property() call
+9c59f3a82ddd7a02c5f469614e4fab8b349d5326 2026-12-01 regulator: qcom_spmi: don't take a sleeping lock in the SAW IPI
+cabdebf489fd3fec7ef575d4d0c0542266b69c88 2026-12-01 gpio: mpc8xxx: Convert to platform remove callback returning void
+9e588a2f6c6d99d04d4b80bc410d570890fe20b8 2026-12-01 gpio: mpc8xxx: Add wake on GPIO support
+f66b5bc0d354d4d9550173ec5b20d4160045e43c 2026-12-01 gpio: mpc8xxx: use a helper variable to store the address of pdev->dev
+dcfecb8e0746c24450f829685ab4abc3ec964de9 2026-12-01 gpio: mpc8xxx: Fix potential use-after-free of IRQ domain
+762c1dc657177ecf42eb0b84dc6f25ff6ef7b3ea 2026-12-01 net/iucv: take a private, writable frame before rewriting it in place
+f620c068874b0fe84a222e3619e490168f788ca5 2026-12-01 ASoC: meson: axg-fifo: request the irq with the clock enabled
+40c07f3c35702cded08842c1c5bf341a5e0c138f 2026-12-01 Bluetooth: hci_core: Initialize IRK before publication
+ab905285592fa24f8367527b4b29b79cad0322e8 2026-12-01 Bluetooth: hci_core: Initialize link key before publication
+d4b334e133690f5b2f8210182911e8c7c067da4a 2026-12-01 Bluetooth: hci_core: Initialize LTK before publication
+556d0398422a995b47c53e37657e105b104b763a 2026-12-01 Bluetooth: btintel: fix buffer over-read in fw payload
+403580855510441e284265d1b44d77c967e7f3ba 2026-12-01 Bluetooth: hci_core: Keep link-key filtering inside RCU
+5ca1ea1c2bbc998b00c402066a1bd18cf020ded0 2026-12-01 ksmbd: implement error handling for STATUS_INFO_LENGTH_MISMATCH in smb server
+4daece6bfaa927403362a3127c40862506a4c272 2026-12-01 ksmbd: require NUL-terminated EA names
+494401830e241d81011bb316cb132dae62aa0ebe 2026-12-01 Merge 4daece6bfaa9 ("ksmbd: require NUL-terminated EA names") into android13-5.15-lts
+45e22c2dacaec05b102a791bdbc3204b9abde1c0 2026-12-01 soreuseport: annotate data-races around reuse->socks[] and num_socks
+0726eef675b9fea868be1d2431c814dccc17ec4c 2026-12-01 Merge 45e22c2dacae ("soreuseport: annotate data-races around reuse->socks[] and num_socks") into android13-5.15-lts
+1191c7e6589536e4a87d6a20d292f947625da69f 2026-12-01 vhost-scsi: validate event queue descriptor direction
+c8c895a4b74f74b1041879a1305b1bcf2941ef43 2026-12-01 vhost-scsi: Fix handling of multiple calls to vhost_scsi_set_endpoint
+f88d73a011b8e2854f30d4491c745a7d92c4762c 2026-12-01 vhost-scsi: reject delayed virtqueue setup
+4da2e23d9ea936bfdc7973cdfa208e391c4fca99 2026-12-01 vhost: reject backend enable without a kick file
+c39f4ac239381969140fc4e115c9ede418846ebe 2026-12-01 block: partitions: reject GPT entries with starting_lba > ending_lba
+7b5167e08f408e52a05ff8a4e4c841fc649532d5 2026-12-01 null_blk: fix opening closed zones at the active zone limit
+8fe92c9ec475e92482f33e2824eb88555b0ec18d 2026-12-01 net: dsa: b53: Enable IGMP and MLD control packet CPU copies
+4168e4bc4d0c78dc1bec7f2b1c8f673e411c21ae 2026-12-01 nvmet-rdma: disconnect only established queues
+7e5d82109891bef938da04b59229f18e2a910250 2026-12-01 nvmet-tcp: limit the connections accepted per work run
+9b06e25fb725f42679b35b8316f1d017f99014d7 2026-12-01 nvmet-rdma: take a device off the list last
+db59223701cc1d566ef7d9cbbf8eed737804fab1 2026-12-01 nvmet-rdma: queue the release work under the mutex
+38834260237456522d2038180691f8f0345095bb 2026-12-01 nvme-tcp: handle number of queue changes
+35ce8624f342165c1daacc4c10e2197fab51a271 2026-12-01 nvme: fix various comment typos
+386fe3612a73e7214c2c3deff2d41ff597613f3c 2026-12-01 nvmet-rdma: disconnect a queue on device removal
+6d74844f5166d47e6cd6fd4b647c8da280dec88f 2026-12-01 tcp: Fix dup-ack detection on non-SACK bidirectional data transfer.
+80e8ed5d9522a27cf46981ad10b8d3c1980963cf 2026-12-01 net: skbuff: reject zero MPLS TTL before decrementing
+4050917cfb76fc590fcc6307026540c3a840e77a 2026-12-01 PM: runtime: Fix check_flush_dependency warning from pm_runtime_remove
+9e00aa0416db2fa9d29cb15146c7aba80b46e164 2026-12-01 ipv4: Call rt_add_uncached_list() if !do_cache in ip_route_input_slow().
+7e64a6195d7a48eaefbdcdd1539cea52f5bac1f9 2026-12-01 drm/amd/pm: track BACO state in the SMU v11 ArmD3 sequence
+5cbff7e5498669cb8c6da3ad4e9990048d2ed219 2026-12-01 ACPI: scan: Print the offline failure message in acpi_bus_offline()
+91d6818cf96a473f944002bbcff2ce4ff2093f7f 2026-12-01 ACPI: scan: Introduce acpi_fetch_acpi_dev()
+9ddcf30a5989c1217f22c083eb4a8a1350176391 2026-12-01 ACPI: scan: Do not hold physical_node_lock across device_offline() and device_online()
+df3eb8852f783a536923d2a4b75c27761cce50cf 2026-12-01 Bluetooth: L2CAP: Clear request identifiers on incoming LE connections
+b5fd9cf9087d8e61e273d8528b67023067d08df6 2026-12-01 net: ethernet: bgmac: preserve forced 2.5 Gbps link speed
+987c01915f0b50048b5bb23365bec5edc51fefd7 2026-12-01 net: dsa: b53: Force flow control for BCM5301X CPU port(s)
+03ec56ae2b0a5d2175534e5191ba0b80f93bb7fc 2026-12-01 net: dsa: b53: restore the NSP IMP port 2 Gbps mode
+fcae973712bf2aeb8e2757dd0540975238ef924a 2026-12-01 ALSA: hda/core: Stop capability walk on empty capability header
+7282397183ff7eee181eeda434fce5fb637e503c 2026-12-01 net: 8139cp: keep Rx masked while NAPI is scheduled
+c5118521af6292ebc9ceaf95684fd7e06734fce7 2026-12-01 bonding: 3ad: don't set BOND_LINK_FAIL on a slave that is not up
+6231bf3403117eaaeb8dfa5690da13218cfc5395 2026-12-01 net: bridge: disable MRP ports before the FDB flush in del_nbp()
+dc52bbdaa3de8a6e5c377ada07039d88cc4e967e 2026-12-01 netfilter: x_tables: check target name before accessing verdict
+8f9894aa0af8cef23cf916a8a6aba34db28d76a0 2026-12-01 netfilter: nf_conntrack_sip: fix OOB read in ct_sip_parse_transport()
+79f068d8a8dccad074604614d5cfd65553ed85df 2026-12-01 netfilter: nf_tables: fix memleak when rule deletion fails with hardware offload
+a2d82bdf0c605f6a59a8f8b7287fae777821eadb 2026-12-01 netfilter: nat: zero newrange before filling it in
+4da7363078755e182368ab2f77be7a84005b1943 2026-12-01 ipv6/tcp: small drop monitor changes
+e1952acabcf9bf5b93150a38837b573186e0e299 2026-12-01 tcp: ipv6: free ireq->ipv6_opt after an RCU grace period
+c1c350965036c42af5b020d6dea33e076fec8f5d 2026-12-01 MIPS: Avoid dead code/data elimination when using recordmcount
+a921716f400bb9e64bb05518eeb211a79c0c6d63 2026-12-01 MIPS: Alchemy: Save the Ethernet address before reusing PROM memory
+b77ef1c11b9e1ff5763140efedfea5d1edbfbcf5 2026-12-01 MIPS: SB1250: Validate and update IRQ affinity
+035175e91b4a92604073762432801cd901d8c5c4 2026-12-01 vfs: preserve subsecond timestamps at filesystem time limits
+8111b7145c72f03fd1665e179311142d8433bd4b 2026-12-01 include/linux/fs.h: add inode_lock_killable()
+9faacb8ce658bcd1812ee4bcab9695affa1400d2 2026-12-01 fs/read_write: make default_llseek() killable
+bf0e9cce2636fc63d1edfcbf6f0c4a9bc0ffaed2 2026-12-01 fs: reject negative offsets for SEEK_DATA and SEEK_HOLE in default_llseek()
+244f03c7d9743a1fe6e0c59a6f6c66af9e132801 2026-12-01 sched/pelt: Fix u32 truncation of the PELT period count
+f59bd30fbbaca276fed2d70eefcb63d5ea1f5792 2026-12-01 locking/osq_lock: Clarify osq_wait_next() calling convention
+35ebae6d5d4bae36be251384ac6ce21e87df0fbc 2026-12-01 locking/osq: Switch osq_wait_next()/atomic_cmpxchg() ordering
+adbebd969ccf51c16cc245b304af7302e0b83126 2026-12-01 locking/osq: Fix unlink queue corruption
+bd2e6477055f0201699ae6c4cfdec0b5d3340a81 2026-12-01 cpufreq: Return -EOPNOTSUPP if no policy supports boost
+2bf7bdd078b045f3eeb0e96900579bbbb777a1bd 2026-12-01 cpufreq: Preserve global boost state on failed updates
+fd0021f0f614f92d789608763cd08c3ae5f3be1c 2026-12-01 cpufreq: Serialize global boost updates
+68ca9afa25eca7df0f10fd08a0c4f7725dce09c4 2026-12-01 Bluetooth: reject invalid LE supervision timeout relationships
+7d9dd8bde61233290cd91a3b589413a43bf69269 2026-12-01 net/mlx5e: IPoIB, Fix QPN lookup race
+36673c6b55a5d5d7496d6ac23daa442e05735373 2026-12-01 calipso: do not charge request socket options to the listener
+2be69f168b67c0e575d2aee0482f03282f797ec8 2026-12-01 ipv6: ICMPV6: Use swap() instead of open coding it
+b4d82579848cd00acd047a9c5228ce6a6a410cb8 2026-12-01 ipv6: Check the Home Address option again before its address is used
+3916a971ba065fbfc7e2f3dff8675ffbc04d9cf2 2026-12-01 ata: libata-scsi: fix MODE SELECT handling of data after the mode page
+4d0e955fb8a07320e71837df2b0ed02a56873b00 2026-12-01 ata: libata-scsi: Simplify ata_scsi_mode_select_xlat()
+76a48d9d09fafbddff1fab49fe3016bdbfa0a4d9 2026-12-01 ata: libata-scsi: reject MODE SELECT mode pages with a wrong SPF bit
+90802c3af24d940e6084bd21745a675c67423bc2 2026-12-01 ata: libata-scsi: fix MODE SELECT field pointer for block descriptor length
+404dfc8032fe7f2666392a3760a6fd7af97e216d 2026-12-01 tracing/probes: bound symstr stores to reserved length
+a225249bb7a08ea5561ed127e325853894bd1ab5 2026-12-01 gpiolib: of: return -ENOENT from of_gpio_count() stub
+e430fb88c8e4fdea0e2286c845e1a2ade7d72e84 2026-12-01 NFSv4.1: retain MDS I/O until both thresholds are met
+a0e04966af23cc5d79926000b3f5bf25e3f4da5b 2026-12-01 SUNRPC: wake poll waiters when an empty pipe is unlinked
+cf6f072e10944d270f22166e388913fe9d2709c3 2026-12-01 SUNRPC: preserve timeout policy when cloning clients
+da5c3b25541edbbeb3b0591857f16cfed98af24c 2026-12-01 SUNRPC: Balance switch queue length on transport removal
+3e04470a631d89c7569ed7f8196251d89dcbcdd5 2026-12-01 SUNRPC: Balance queue accounting when relocating a task
+52ad5e82e5a793ab401218797aa1d8af996e08df 2026-12-01 ipv6: ignore link state in gateway check
+7526f96bcfd3821b3b168783d4ddeb13db5a28a6 2026-12-01 team: Add matching error label for failed action
+73d21ec628e7dbf23eca4842667b151b5489fe40 2026-12-01 team: fix promisc/allmulti leak in team_port_add error path
+10ca23dd8825b4998ff0d7039e566a94650eff24 2026-12-01 Merge 73d21ec628e7 ("team: fix promisc/allmulti leak in team_port_add error path") into android13-5.15-lts
+52d46f2a95586816ace4379da1938dfd6fa06e41 2026-12-01 net: protect negative destination advice with RCU
+e28868f8bb7c1f2308b230918582cda80bf3afbf 2026-12-01 Merge 52d46f2a9558 ("net: protect negative destination advice with RCU") into android13-5.15-lts
+b3a08ec98bf58e2d3bc4097786b2ee2da1358d78 2026-12-01 sctp: report the partially delivered MID in PARTIAL_DELIVERY_ABORTED
+4d84612fe89a9434cde9eb5142c4b7cf959c4ba9 2026-12-01 sctp: reset stored flag for each association
+10ca98b03112eba6968a64ae42d70293ff0d2c4d 2026-12-01 tracing/eprobe: Fix 1-byte signed field fetch in get_event_field()
+850c80adbe23bc61f1e003b32bccd060affda2da 2026-12-01 wifi: ath9k_htc: do not start ANI before the first channel is set
+13cde871322fdb73ed8973c80d0b1e5191c65866 2026-12-01 wifi: cfg80211: release rejected nontransmitted BSS reference
+03b90773a44ebb924630d67d393406ac2e9329f7 2026-12-01 wifi: cfg80211: don't truncate the merged MBSSID profile length
+c350207957f775e9c4c53aa9010c2b590cf13306 2026-12-01 wifi: mac80211: recheck injected headers after removing FCS
+3701fd7077b6622197742e047f8552702a244292 2026-12-01 wifi: mac80211: recheck the IBSS station limit before insertion
+d9a5f6cf0ad00570308bd5e623c25d5fb3d43d05 2026-12-01 wifi: mac80211: recheck the OCB station limit before insertion
+7f0b60ad5df74e8edcf11009937b5dd90498f93d 2026-12-01 wifi: mac80211: bound pending IBSS station allocations
+d564176858a7d2103450a5a48e88f43e1d3e42ff 2026-12-01 wifi: mac80211: bound pending OCB station allocations
+8c70068d8fecfd5f4d9a0487edcdcbc17c81c0e8 2026-12-01 gpio: brcmstb: fix UAF after IRQ domain setup failure
+6b738819cfff97a1aa821831362c06e3aabb886a 2026-12-01 gpio: rockchip: Fix debounce arithmetic for GPIO v2
+2a9d715a039871425a08e4c4f78633093bbb7304 2026-12-01 gpio: sodaville: fix use-after-free bug when registering the irqchip
+3725f3f0e2d2b54732df83fc7e8a285193d8cc1a 2026-12-01 dm log userspace: drop the device reference on error
+308bde4052bc7167b2e00d347990284a5c8f753e 2026-12-01 dm cache: reject kcopyd client destory if it setup failed
+43b67bfad18dbb90521051fd5e8e8b7c9d08236b 2026-12-01 dm crypt: fix use of uninitialized percpu_counter in ctr error path
+80d03a97ae9e5f77b205aee21a95020865247f10 2026-12-01 dm mpath: fix buffer overflow in parse_hw_handler()
+6f74a29804f03e9e10368a366e832ec950bca247 2026-12-01 dm mpath: cap queue_if_no_path_timeout_secs
+395e3dc784951ef00c491e23ec1887b614edeb1d 2026-12-01 dm thin: avoid wrapping no_space_timeout
+61f181e351020f01027e0e78b933a3b004df46cb 2026-12-01 dm-sysfs: fix misbehavior if kobject_init_and_add fails
+3cac4533e0d6ef1c1f49ed806bea79639ea70308 2026-12-01 dm persistent data: don't leak bufio buffer if find_leaf fails
+6a227764d4e9ffdbe9ab4e59e9b24e21fa0e91bd 2026-12-01 dm snapshot: fix discard writing into the next COW chunk
+40118c02300b4fff9a264530eb6684a43ff068e9 2026-12-01 dm zoned: back off when reclaim cannot make progress
+4f035aceb6dc9c8704b9e5da1758cbe0f457199c 2026-12-01 dm zoned: do not reclaim a random zone into another random zone
+08ec0cf4165c71cc8c9064773d9e3a2b7ac57a22 2026-12-01 dm-cache: fix NULL pointer dereference on open failure
+ef8ca6de99a176c1748eda2c4f77d0db5e05474e 2026-12-01 dm-cache: fix ending a cursor that never began
+c6472608f26f192d0843e75a3fa1cb2f308bfc49 2026-12-01 dm-integrity: don't recalculate with HMAC because of a dirty bitmap
+2897307f98c917017426e352bb94a998b93af310 2026-12-01 dm-integrity: don't attempt to commit journal on disabled device
+5d9908dcbe0e1ed3e2807488fe703b83fdf11552 2026-12-01 dm-raid: bound array_position before indexing failed_devices
+4e4f0952e0db97ed8e4f735d1c85afa00704885f 2026-12-01 dm-thin: fix leak if __set_snapshot_details fails
+5577a8f0d1b2143666ce93e2b920aad38e6c7483 2026-12-01 dm-thin: fix parsing of feature arguments
+880df0d36c48b5f05903179cef2a93a9d8200f01 2026-12-01 vt: serialise the producers of the flip buffer
+09f2ee07613112bdfbafac918cc0939f68c0b0c3 2026-12-01 comedi: addi_apci_1500: fix clearing of the gate enable
+0d09e99196a311db5e3ae75903bf554f74430de5 2026-12-01 comedi: ni_660x: don't poll without a DMA channel
+b5fec8b02b259d494d02d4ae5f275558b1b297b9 2026-12-01 comedi: ni_tio: Fix overflow of the clock period
+5a00135ae3e337038e1696955bbcff2c7808bd7e 2026-12-01 comedi: vmk80xx: report failed transfers of the K8061
+2894719f48efd7134900e725a4cefde18b7ffce6 2026-12-01 iio: hid-sensors: fix a division by zero
+72328036bb4101bc5cf35c1e5ae5b2eaa17d7b75 2026-12-01 misc: bcm-vk: fix DMA allocation memory leak
+5ac2bf17444ff62fed09c1a8d2dbc72cdc254f47 2026-12-01 misc: ibmvmc: initialize HMC state before device registration
+f183a0fb89ef5b84dfb14cb415d34b9d0960e710 2026-12-01 serial: 8250_lpss: don't divide by 0 above 6.25 Mbaud
+eb989d3941a99a5414a6fe9dc3c800acfb758977 2026-12-01 serial: samsung: don't leak the tty on an RX IRQ
+746f359b7f8488508c0e3a8be0b051356060f681 2026-12-01 serial: samsung: put the previous baud clock
+648de601cb15f13703de3b81590a140dbfa33196 2026-12-01 usb: pci-quirks: always assert xHCI OS ownership
+60c0177a6334dcb4f32a71cde33e09c127ba9d9e 2026-12-01 USB: serial: garmin_gps: fix deadlock on reset request
+dda790fa08fb17ad57bb5609e4b132b01f1e47be 2026-12-01 USB: serial: oti6858: fix the teardown order in close
+a3cc63a534a9a6d9489c437de400fd2b055c2a80 2026-12-01 usb: uas: ignore UAS for ASMT135x bridges (174c:55aa)
+ae987e804d8c18679b117fd55dd55a5c88b195b5 2026-12-01 usb: usbtest: prevent divide by zero in simple_io() with zero length
+02d11b2e20bbd98b6496458ebc7522f6d429dc36 2026-12-01 usb: gadget: f_mass_storage: take filesem in nofua store to fix backing-file UAF
+d5e34684b1cdf9635f5c73e1c8ca02c886a81796 2026-12-01 usb: gadget: f_midi: fix UAF race during IN request handling
+98c210b48aa79e376785f3b70deb26af7f38742f 2026-12-01 usb: gadget: f_ncm: restart the TX timer if the TX freelist is empty
+ce8c7b4b562aa7c3847145dc2e3a2d0953a054b2 2026-12-01 usb: gadget: u_serial: fix NULL deref in gs_close() after failed open
+b1da101541395e27242f94641e88f71139337e7a 2026-12-01 usb: dwc3: gadget: Clear delayed stop on End Transfer completion
+0bfa0e74c43caa68207ba89191d21ada76636502 2026-12-01 w1: don't hold list_mutex while a slave is torn down
+c8eaffb86c7652ba270af2fd3561e16112ba99c6 2026-12-01 w1: ds2482: set the strong pull-up with its byte
+3403cbd4a388efac6d255a2e6a1f6cc4d33056e0 2026-12-01 w1: ds2805: use the bus mutex to talk on the bus
+aac3a44c3fba9e2851d82ecc591dc9c789626b33 2026-12-01 w1: ds28e04: use the bus mutex to talk on the bus
+61ea257fec4085dbd4795f759eedf01ac1166fff 2026-12-01 w1: netlink: drop the slave after the bus is unlocked
+00a15f18d3e9780e6fa3747982edc66ba99db5d9 2026-12-01 w1: remove the master's files before taking its locks
+6f9fc6db4e225e4b6d5c5c3959e6417984259047 2026-12-01 w1: use the bus mutex for the "rw" file
+37aba0cb121fe1ef814ed69828a9a87333d0a282 2026-12-01 w1: w1_therm: leave the slaves of other families alone
+f669abbb186f8de34c775855c64e8659ecb365a1 2026-12-01 USB: serial: garmin_gps: validate packet data length in nat_receive()
+be5b64cd8fbdca9d052a250be3f09fb2105ecac4 2026-12-01 USB: serial: sierra: validate URB length in instat callback
+abd545b7f14f9533359ceee64827ca63432499f4 2026-12-01 USB: serial: io_edgeport: fix NULL-deref on early status
+f6e1a3ce87f6e62b244195680a0b73cf31ddb16c 2026-12-01 USB: serial: io_edgeport: fix potential close() use-after-free
+66d5430c708628dd7f81b4bd5915bc7714ca80e6 2026-12-01 USB: serial: io_edgeport: fix potential NULL-deref at open
+59d4969eb790e7ccc1fa64fef57d4ae00d229e5a 2026-12-01 USB: serial: io_edgeport: fix potential fifo corruption
+8bd8e1286d1526caea452706e7b1f719490bfc7a 2026-12-01 USB: serial: io_edgeport: fix potential use-after-free on disconnect
+511c01534cc4ed2b0647bc22ce10f841a02ce32b 2026-12-01 USB: serial: io_edgeport: move initial termios update to open()
+5178a0a4b68a27149ab3af94f9b5af223edcc691 2026-12-01 USB: serial: io_edgeport: serialise MCR accesses
+4eafda6f8461e0186ad401574521ef5b92324a76 2026-12-01 iio: accel: kxsd9: Fix potential use-after-free on removal
+939eec1131c3e782e77d2d37efed56c8c7730804 2026-12-01 iio: afe: rescale: expose offset if rescaler or source has one
+ade824f7d10bdc86406bc4a04881422a79b62f61 2026-12-01 iio: atlas-ezo: Fix humidity channel read support
+22e3a2f5489626758237a42f5df565ea8e28cab9 2026-12-01 iio: dac: mcp4725: Update the cached DAC value only on success
+2c07497e23b911e3df75d88d738f45d23025b318 2026-12-01 iio: gyro: bmg160: reject duplicate event disable
+835481a3a7c34d27fec24de8e73b2226d5fe0365 2026-12-01 iio: hid-sensor: Fix scale for magnetic north heading
+67d6378a42c57bed9e690e71f80a43560b04c486 2026-12-01 iio: hid-sensors: fix fractional part for unit exponents -7 and -8
+3154ba57a6b212e62ba8c129458ad17e3d63c3d0 2026-12-01 iio: humidity: am2315: fix negative temperature decoding
+60a848201aa53e82ac7971842a656c275ee2ef4b 2026-12-01 iio: imu: inv_mpu6050: fix magnetometer scale of Y and Z axes
+301caa1c3f53be0855a17feeed0aa00d3823d6d0 2026-12-01 iio: imu: kmx61: reject duplicate event disable
+6c3a4e702d5d32c8bd4da085259ceb5ac1efa16b 2026-12-01 iio: light: tsl2591: don't divide by zero
+76598ec1df79898e74fb448e0d5499dc7be313e5 2026-12-01 iio: light: vcnl4035: Fix reversed ALS mode bit
+de26987823149b874b9ca5039ecac62b89cdfb23 2026-12-01 iio: magnetometer: mmc35240: leave cache-only mode before the cache sync
+56ea28f8252dfb8db4c49a6f662aacf274f307af 2026-12-01 iio: trigger: Return an error when the trigger has no free irq
+8b664a0ce34c078ee834415c29b7f9da49b8a793 2026-12-01 sctp: fix skb_over_panic when adding addresses with a pending delete of another family
+eada1e958642a56160d4634516e7fe8410d80757 2026-12-01 nvme: fix deadlock on nvme_subsystems_lock in nvme_init_subsystem()
+86fe1770040e2e95ddb03cadc1f34445d2d8a475 2026-12-01 tcp: fix NULL pointer dereference when restarting a Fast Open listener
+cff576b730a59c248b2377ea54960957e86cf0b4 2026-12-01 powerpc/watchdog: disable watchdog when watchdog_thresh=0
+a35b8c7f8cbe3b70069998be049be9e84344d01c 2026-12-01 ARM: 9359/1: flush: check if the folio is reserved for no-mapping addresses
+4aca7124fd8c9f7ed15198430d6ca7ec63f90b13 2026-12-01 vfio/platform: prevent read-only region mappings from becoming writable
+95d4575c6a73596689bc01cab742bd2410b00e9a 2026-12-01 vfio/fsl-mc: prevent read-only region mappings from becoming writable
+d3375e5dde1f8dbf1e0f56677e2babe55ed11b65 2026-12-01 fs/stat.c: avoid harmless garbage value problem in vfs_statx_path()
+965027fe7753443a20edea7f7ba28cd5e6771300 2026-12-01 bootconfig: Trim unquoted values at end of file
+4ae445b6cc6bf14f4aeec9ddbc7c31379eff7038 2026-12-01 Bluetooth: hci_core: Fix not checking skb length on hci_scodata_packet
+9bdc23a21e3dd189f7352bc41f3c7f225a21ec07 2026-12-01 Linux 5.15.227
+494211fa98cc076eb6f5a607bb7e1d5f225712d4 2026-12-01 Merge 5.15.227 into android13-5.15-lts
+f8168587f2fec578fb53950a5b960c50eb7f2ded 2026-12-02 UPSTREAM: net: ipv6: keep room for the mac header in dst_dev_overhead()
+50f76b712910d3eceb6e22d78773038444595810 2026-12-05 Merge branch 'android13-5.15-lts' of https://android.googlesource.com/kernel/common into HEAD
+b32088af580cad900d7f1c321e9a020828a174c3 2026-12-08 mm: shmem: Export shmem_file()
+4f12bb67fa6de69017ec0546769955b871d76601 2026-12-07 UPSTREAM: tracing/histograms: Verify event_call identity when updating synth_event refcount
+e8f4a85192961c8b883f9fb6926642d1fe7d67f4 2026-12-08 Merge tag 'ASB-2026-12-07_13-5.15' of https://android.googlesource.com/kernel/common into HEAD
